@@ -1,0 +1,201 @@
+age	gender	race	vital_status	stage	pathologic_n	pathologic_t	prior_malignancy	treatment_type	treatment_received	days_to_death	days_to_last_follow_up
+67	Male	white	Dead	Stage III	N0	T3a	No	"Radiation Therapy, NOS"	No	1070	1070
+67	Male	white	Dead	Stage III	N0	T3a	No	"Pharmaceutical Therapy, NOS"	No	1070	1070
+49	Female	black or african american	Alive	Stage I	NX	T1a	No	"Radiation Therapy, NOS"	No		608
+49	Female	black or african american	Alive	Stage I	NX	T1a	No	"Pharmaceutical Therapy, NOS"	No		608
+69	Female	black or african american	Alive	Stage IIIB	N2	T4	No	"Radiation Therapy, NOS"	No		896
+69	Female	black or african american	Alive	Stage IIIB	N2	T4	No	"Pharmaceutical Therapy, NOS"	Yes		896
+69	Female	black or african american	Alive	Stage IIIB	N2	T4	No		No		896
+75	Male	white	Alive	Stage I	NX	T1a	No				586
+59	Female	black or african american	Dead	Stage IIA	N1	T2a	No		No	1686	1683
+59	Female	black or african american	Dead	Stage IIA	N1	T2a	No	"Radiation Therapy, NOS"	Yes	1686	1683
+59	Female	black or african american	Dead	Stage IIA	N1	T2a	No	"Pharmaceutical Therapy, NOS"	Yes	1686	1683
+81	Male	white	Dead	Stage III		T3	Yes	Chemotherapy	Yes	343	343
+81	Male	white	Dead	Stage III		T3	Yes	Targeted Molecular Therapy	Yes	343	343
+81	Male	white	Dead	Stage III		T3	Yes	Targeted Molecular Therapy	Yes	343	343
+81	Male	white	Dead					"Pharmaceutical Therapy, NOS"	Yes	343	
+81	Male	white	Dead					"Radiation Therapy, NOS"	Yes	343	
+81	Male	white	Dead					"Pharmaceutical Therapy, NOS"	Yes	343	
+81	Male	white	Dead					"Radiation Therapy, NOS"	No	343	
+81	Male	white	Dead					"Pharmaceutical Therapy, NOS"	No	343	
+81	Male	white	Dead					"Pharmaceutical Therapy, NOS"	Yes	343	
+64	Male	white	Alive	Stage I	NX	T1		"Radiation Therapy, NOS"	No		
+64	Male	white	Alive	Stage I	NX	T1		"Pharmaceutical Therapy, NOS"	No		
+64	Male	white	Alive	Stage I	NX	T1		"Surgery, NOS"	Yes		
+64	Male	white	Alive	Stage I	NX	T1b	no	"Radiation Therapy, NOS"	No		1257
+64	Male	white	Alive	Stage I	NX	T1b	no	"Pharmaceutical Therapy, NOS"	No		1257
+77	Male	black or african american	Alive	Stage I	NX	T1a	Yes	"Pharmaceutical Therapy, NOS"	Unknown		2294
+77	Male	black or african american	Alive	Stage I	NX	T1a	Yes	"Radiation Therapy, NOS"	Unknown		2294
+77	Male	black or african american	Alive	Stage II	NX	TX		"Pharmaceutical Therapy, NOS"	Yes		
+77	Male	black or african american	Alive	Stage II	NX	TX		"Radiation Therapy, NOS"	No		
+77	Male	black or african american	Alive	Stage II	NX	TX		"Surgery, NOS"	No		
+77	Male	black or african american	Alive	Stage II	NX	TX		"Pharmaceutical Therapy, NOS"	Yes		
+50	Male	black or african american	Dead	Stage IA	N0	T1	Yes	"Pharmaceutical Therapy, NOS"	No	1085	1001
+50	Male	black or african american	Dead	Stage IA	N0	T1	Yes		No	1085	1001
+50	Male	black or african american	Dead	Stage IA	N0	T1	Yes	"Radiation Therapy, NOS"	No	1085	1001
+50	Male	black or african american	Dead							1085	
+73	Male	white	Alive	Stage III	N0	T3b	No	"Radiation Therapy, NOS"	No		1251
+73	Male	white	Alive	Stage III	N0	T3b	No	"Pharmaceutical Therapy, NOS"	No		1251
+54	Female	white	Alive					"Pharmaceutical Therapy, NOS"	Yes		
+54	Female	white	Alive					"Radiation Therapy, NOS"	No		
+54	Female	white	Alive					"Surgery, NOS"	Yes		
+54	Female	white	Alive	Stage I	N0	T1b	Yes	"Radiation Therapy, NOS"	No		842
+54	Female	white	Alive	Stage I	N0	T1b	Yes	"Pharmaceutical Therapy, NOS"	No		842
+54	Female	white	Alive					"Radiation Therapy, NOS"	No		
+54	Female	white	Alive					"Pharmaceutical Therapy, NOS"	No		
+54	Female	white	Alive					"Surgery, NOS"	Yes		
+40	Male	white	Alive	Stage I	N0	T1a	No	"Radiation Therapy, NOS"	No		347
+40	Male	white	Alive	Stage I	N0	T1a	No	"Pharmaceutical Therapy, NOS"	No		347
+61	Female	black or african american	Dead	Stage IIIA	N2	T2a	No	"Radiation Therapy, NOS"	Yes	448	71
+61	Female	black or african american	Dead	Stage IIIA	N2	T2a	No	"Pharmaceutical Therapy, NOS"	Yes	448	71
+61	Female	black or african american	Dead	Stage IIIA	N2	T2a	No		No	448	71
+53	Male	white	Alive	Stage II	NX	T2b	No	"Pharmaceutical Therapy, NOS"	No		214
+53	Male	white	Alive	Stage II	NX	T2b	No	"Radiation Therapy, NOS"	No		214
+68	Male	black or african american	Dead				No		No	372	372
+68	Male	black or african american	Dead				No	Chemotherapy	Yes	372	372
+68	Male	black or african american	Dead				No	"Pharmaceutical Therapy, NOS"	Yes	372	372
+68	Male	black or african american	Dead				No	"Surgery, NOS"	No	372	372
+68	Male	black or african american	Dead				No	"Radiation Therapy, NOS"	No	372	372
+68	Male	black or african american	Dead				No	Chemotherapy	Yes	372	372
+68	Male	black or african american	Dead				No	Chemotherapy	Yes	372	372
+68	Male	black or african american	Dead				No	"Pharmaceutical Therapy, NOS"	Yes	372	372
+68	Male	black or african american	Dead				No	"Radiation Therapy, NOS"	No	372	372
+54	Male	white	Alive	Stage I	N0	T1b	No	"Pharmaceutical Therapy, NOS"	No		641
+54	Male	white	Alive	Stage I	N0	T1b	No	"Radiation Therapy, NOS"	No		641
+54	Male	white	Alive	Stage I	N0	T1a		"Surgery, NOS"	Yes		
+54	Male	white	Alive	Stage I	N0	T1a		"Radiation Therapy, NOS"	No		
+54	Male	white	Alive	Stage I	N0	T1a		"Pharmaceutical Therapy, NOS"	No		
+63	Female	white	Alive	Stage IA	N0	T1b	No	"Radiation, External Beam"	Yes		652
+63	Female	white	Alive	Stage IA	N0	T1b	No	Chemotherapy	Yes		652
+63	Female	white	Alive	Stage IA	N0	T1b	No	Chemotherapy	Yes		652
+63	Female	white	Alive	Stage IA	N0	T1b	No	"Surgery, NOS"	Yes		652
+63	Female	white	Alive	Stage IA	N0	T1b	No	"Radiation, External Beam"	Yes		652
+63	Female	white	Alive	Stage IA	N0	T1b	No	Chemotherapy	Yes		652
+63	Female	white	Alive		N1a	T1c		"Pharmaceutical Therapy, NOS"	No		
+63	Female	white	Alive		N1a	T1c		"Radiation Therapy, NOS"	No		
+40	Male	black or african american	Dead	Stage II	NX	T2	Yes		No	407	373
+40	Male	black or african american	Dead	Stage II	NX	T2	Yes	"Radiation Therapy, NOS"	Yes	407	373
+40	Male	black or african american	Dead	Stage II	NX	T2	Yes	"Radiation Therapy, NOS"	Yes	407	373
+40	Male	black or african american	Dead	Stage II	NX	T2	Yes	"Pharmaceutical Therapy, NOS"	No	407	373
+40	Male	black or african american	Dead	Stage II	NX	T2	Yes	"Radiation Therapy, NOS"	Yes	407	373
+40	Male	black or african american	Dead	Stage II	NX	T2	Yes	"Pharmaceutical Therapy, NOS"	No	407	373
+40	Male	black or african american	Dead							407	
+64	Male	white	Alive	Stage I	N0	T1a	No	"Pharmaceutical Therapy, NOS"	No		618
+64	Male	white	Alive	Stage I	N0	T1a	No	"Radiation Therapy, NOS"	No		618
+84	Male	black or african american	Alive	Stage I	NX	T1b	No	"Radiation Therapy, NOS"	Unknown		379
+84	Male	black or african american	Alive	Stage I	NX	T1b	No	"Pharmaceutical Therapy, NOS"	Unknown		379
+45	Female	white	Dead					"Pharmaceutical Therapy, NOS"	No	1364	
+45	Female	white	Dead					"Radiation Therapy, NOS"	No	1364	
+45	Female	white	Dead	Stage I	NX	T1a	Yes			1364	1364
+45	Female	white	Dead					"Radiation Therapy, NOS"	No	1364	
+45	Female	white	Dead					"Pharmaceutical Therapy, NOS"	Yes	1364	
+67	Male	black or african american	Dead				No	"Pharmaceutical Therapy, NOS"	Yes	122	122
+67	Male	black or african american	Dead				No	Chemotherapy	Yes	122	122
+67	Male	black or african american	Dead				No	Chemotherapy	Yes	122	122
+67	Male	black or african american	Dead				No		No	122	122
+67	Male	black or african american	Dead				No	"Radiation Therapy, NOS"	No	122	122
+53	Male	black or african american	Alive	Stage I	NX	T1a	No				803
+62	Male	white	Alive	Stage I	NX	T1a	No	"Pharmaceutical Therapy, NOS"	No		924
+62	Male	white	Alive	Stage I	NX	T1a	No	"Radiation Therapy, NOS"	No		924
+48	Male	white	Alive	Stage I	NX	T1a	No	"Radiation Therapy, NOS"	No		600
+48	Male	white	Alive	Stage I	NX	T1a	No	"Pharmaceutical Therapy, NOS"	No		600
+58	Male	white	Alive	Stage I	NX	T1a	No	"Pharmaceutical Therapy, NOS"	No		183
+58	Male	white	Alive	Stage I	NX	T1a	No	"Radiation Therapy, NOS"	No		183
+54	Female	white	Dead					"Radiation Therapy, NOS"	Unknown	1498	
+54	Female	white	Dead					"Pharmaceutical Therapy, NOS"	Unknown	1498	
+54	Female	white	Dead					"Surgery, NOS"	Yes	1498	
+54	Female	white	Dead	Stage III	NX	T3a	Yes	"Radiation Therapy, NOS"	No	1498	1498
+54	Female	white	Dead	Stage III	NX	T3a	Yes	Targeted Molecular Therapy	Yes	1498	1498
+64	Male	black or african american	Dead	Stage IB	N0	T2	No	"Radiation Therapy, NOS"	Unknown	1446	1443
+64	Male	black or african american	Dead	Stage IB	N0	T2	No		No	1446	1443
+64	Male	black or african american	Dead	Stage IB	N0	T2	No	"Pharmaceutical Therapy, NOS"	Unknown	1446	1443
+60	Female	white	Alive					"Surgery, NOS"	No		
+60	Female	white	Alive					"Surgery, NOS"	No		
+60	Female	white	Alive					"Radiation Therapy, NOS"	No		
+60	Female	white	Alive					"Pharmaceutical Therapy, NOS"	No		
+60	Female	white	Alive	Stage I	NX	T1a	No	"Pharmaceutical Therapy, NOS"	No		1188
+60	Female	white	Alive	Stage I	NX	T1a	No	"Radiation Therapy, NOS"	No		1188
+70	Male	white	Alive	Stage IV	NX	T2a	No	"Pharmaceutical Therapy, NOS"	No		547
+70	Male	white	Alive	Stage IV	NX	T2a	No	"Radiation Therapy, NOS"	No		547
+63	Male	white	Alive	Stage III	N0	T3	No				921
+62	Male	white	Alive	Stage III	N0	T3	No	Chemotherapy	Yes		1490
+62	Male	white	Alive	Stage III	N0	T3	No	"Pleurodesis, NOS"	No		1490
+62	Male	white	Alive	Stage III	N0	T3	No	"Radiation, External Beam"	Yes		1490
+62	Male	white	Alive	Stage III	N0	T3	No	Chemotherapy	Yes		1490
+62	Male	white	Alive	Stage III	N0	T3	No	Targeted Molecular Therapy	Yes		1490
+79	Female	white	Alive					"Surgery, NOS"	No		
+79	Female	white	Alive					"Radiation Therapy, NOS"	No		
+79	Female	white	Alive					"Surgery, NOS"	No		
+79	Female	white	Alive					"Pharmaceutical Therapy, NOS"	Yes		
+79	Female	white	Alive	Stage III	N1	T3a	No	Targeted Molecular Therapy	Yes		1938
+56	Male	white	Dead	Stage IB	N0	T2a	No	"Radiation Therapy, NOS"	Unknown	1575	1543
+56	Male	white	Dead	Stage IB	N0	T2a	No		No	1575	1543
+56	Male	white	Dead	Stage IB	N0	T2a	No	"Pharmaceutical Therapy, NOS"	Unknown	1575	1543
+66	Male	white	Alive	Stage II	NX	T2a	No	"Pharmaceutical Therapy, NOS"	No		805
+66	Male	white	Alive	Stage II	NX	T2a	No	"Radiation Therapy, NOS"	No		805
+64	Male	white	Alive	Stage I	NX	T1a	No	"Radiation Therapy, NOS"	No		1662
+64	Male	white	Alive	Stage I	NX	T1a	No	"Pharmaceutical Therapy, NOS"	No		1662
+62	Female	black or african american	Alive	Stage I	NX	T1b	No	"Radiation Therapy, NOS"	No		536
+62	Female	black or african american	Alive	Stage I	NX	T1b	No	"Pharmaceutical Therapy, NOS"	No		536
+66	Male	white	Alive	Stage I	NX	T1a	Yes	"Radiation Therapy, NOS"	Unknown		1060
+66	Male	white	Alive	Stage I	NX	T1a	Yes	"Pharmaceutical Therapy, NOS"	Unknown		1060
+66	Male	white	Alive	Stage I	NX	T1		"Pharmaceutical Therapy, NOS"	No		
+66	Male	white	Alive	Stage I	NX	T1		"Surgery, NOS"	Yes		
+66	Male	white	Alive	Stage I	NX	T1		"Radiation Therapy, NOS"	No		
+83	Male	white	Alive	Stage I	NX	T1b	No	"Pharmaceutical Therapy, NOS"	No		786
+83	Male	white	Alive	Stage I	NX	T1b	No	"Radiation Therapy, NOS"	No		786
+63	Male	white	Dead					"Pharmaceutical Therapy, NOS"	No	139	
+63	Male	white	Dead					"Radiation Therapy, NOS"	Yes	139	
+63	Male	white	Dead					"Surgery, NOS"	No	139	
+63	Male	white	Dead	Stage IV	NX	T2	No	"Radiation, External Beam"	Yes	139	139
+63	Male	white	Dead	Stage IV	NX	T2	No	"Pharmaceutical Therapy, NOS"	No	139	139
+63	Male	white	Dead	Stage IV	NX	T2	No	"Radiation, External Beam"	Yes	139	139
+63	Male	white	Dead	Stage IV	NX	T2	No	"Radiation, External Beam"	Yes	139	139
+50	Male	white	Alive					"Surgery, NOS"	Yes		
+50	Male	white	Alive					"Radiation Therapy, NOS"	No		
+50	Male	white	Alive					"Pharmaceutical Therapy, NOS"	No		
+50	Male	white	Alive					"Pharmaceutical Therapy, NOS"	No		
+50	Male	white	Alive					"Radiation Therapy, NOS"	No		
+50	Male	white	Alive					"Surgery, NOS"	Yes		
+50	Male	white	Alive					"Surgery, NOS"	No		
+50	Male	white	Alive	Stage III	NX	T3a	No	"Radiation Therapy, NOS"	No		1186
+50	Male	white	Alive	Stage III	NX	T3a	No	"Pharmaceutical Therapy, NOS"	No		1186
+65	Male	white	Alive	Stage I	NX	T1a	No	"Radiation Therapy, NOS"	No		885
+65	Male	white	Alive	Stage I	NX	T1a	No	"Pharmaceutical Therapy, NOS"	No		885
+77	Male	white	Dead	Stage I	NX	T1b	No	"Pharmaceutical Therapy, NOS"	No	933	933
+77	Male	white	Dead	Stage I	NX	T1b	No	"Radiation Therapy, NOS"	No	933	933
+63	Male	white	Alive	Stage I	NX	T1a	No	"Radiation Therapy, NOS"	No		893
+63	Male	white	Alive	Stage I	NX	T1a	No	"Pharmaceutical Therapy, NOS"	No		893
+79	Female	white	Alive	Stage IIIC	N3	T2	No	Chemotherapy	Yes		1246
+79	Female	white	Alive	Stage IIIC	N3	T2	No	"Radiation, External Beam"	Yes		1246
+79	Female	white	Alive	Stage IIIC	N3	T2	No	"Surgery, NOS"	Yes		1246
+71	Female	white	Alive		NX	T1a	Yes	"Radiation Therapy, NOS"	No		1857
+71	Female	white	Alive		NX	T1a	Yes	"Pharmaceutical Therapy, NOS"	No		1857
+71	Female	white	Alive					"Radiation Therapy, NOS"	No		
+71	Female	white	Alive					"Pharmaceutical Therapy, NOS"	No		
+60	Female	white	Alive	Stage II	N0	T2	No	Chemotherapy	Yes		795
+60	Female	white	Alive	Stage II	N0	T2	No	Chemotherapy	Yes		795
+60	Female	white	Alive	Stage II	N0	T2	No	"Radiation, External Beam"	Yes		795
+60	Female	white	Alive	Stage II	N0	T2	No	"Surgery, NOS"	Yes		795
+58	Male	white	Alive	Stage I	NX	T1	No				578
+69	Male	white	Alive	Stage III	N0	T3a	No				233
+74	Male	white	Dead	Stage I	NX	T1b	No	"Pharmaceutical Therapy, NOS"	No	1500	1500
+74	Male	white	Dead	Stage I	NX	T1b	No	"Radiation Therapy, NOS"	No	1500	1500
+32	Female	white	Dead					"Surgery, NOS"	No	697	
+32	Female	white	Dead					"Pharmaceutical Therapy, NOS"	Yes	697	
+32	Female	white	Dead					"Radiation Therapy, NOS"	No	697	
+32	Female	white	Dead					"Surgery, NOS"	No	697	
+32	Female	white	Dead					"Surgery, NOS"	No	697	
+32	Female	white	Dead					"Pharmaceutical Therapy, NOS"	No	697	
+32	Female	white	Dead					"Surgery, NOS"	No	697	
+32	Female	white	Dead					"Radiation Therapy, NOS"	No	697	
+32	Female	white	Dead					"Pharmaceutical Therapy, NOS"	Yes	697	
+32	Female	white	Dead					"Surgery, NOS"	No	697	
+32	Female	white	Dead					"Surgery, NOS"	No	697	
+32	Female	white	Dead					"Radiation Therapy, NOS"	No	697	
+32	Female	white	Dead	Stage III	N1	T3b	No	Chemotherapy	Yes	697	697
+32	Female	white	Dead	Stage III	N1	T3b	No	Targeted Molecular Therapy	Yes	697	697
+32	Female	white	Dead	Stage III	N1	T3b	No	Targeted Molecular Therapy	Yes	697	697
+32	Female	white	Dead	Stage III	N1	T3b	No	Targeted Molecular Therapy	Yes	697	697
+32	Female	white	Dead	Stage III	N1	T3b	No	Chemotherapy	Yes	697	697
+32	Female	white	Dead	Stage III	N1	T3b	No	Chemotherapy	Yes	697	697

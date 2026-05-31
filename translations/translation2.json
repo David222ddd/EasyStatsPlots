@@ -1,0 +1,3469 @@
+{
+  "languages": [
+    "cn",
+    "en",
+    "ja"
+  ],
+  "translation": [
+    {
+      "cn": "语言",
+      "en": "Language",
+      "ja": "言語"
+    },
+    {
+      "cn": "Home 主页",
+      "en": "Home",
+      "ja": "ホーム"
+    },
+    {
+      "cn": "About 关于页",
+      "en": "About",
+      "ja": "概要"
+    },
+    {
+      "cn": "Help 帮助页",
+      "en": "Help",
+      "ja": "ヘルプ"
+    },
+    {
+      "cn": "描述性统计",
+      "en": "Descriptive Statistics",
+      "ja": "記述統計"
+    },
+    {
+      "cn": "定性资料分析",
+      "en": "Categorical Analysis",
+      "ja": "質的データ分析"
+    },
+    {
+      "cn": "定量资料分析",
+      "en": "Quantitative Analysis",
+      "ja": "量的データ分析"
+    },
+    {
+      "cn": "相关性分析",
+      "en": "Correlation Analysis",
+      "ja": "相関分析"
+    },
+    {
+      "cn": "一致性检验",
+      "en": "Consistency Tests",
+      "ja": "一致性検定"
+    },
+    {
+      "cn": "生存数据与回归分析",
+      "en": "Survival & Regression",
+      "ja": "生存・回帰分析"
+    },
+    {
+      "cn": "面向医学与临床研究的一站式零代码交互统计分析平台 —— 涵盖描述统计、假设检验、相关性分析、一致性检验、回归建模与生存分析的完整工作流",
+      "en": "An all-in-one no-code interactive statistical analysis platform for medical and clinical research — covering descriptive statistics, hypothesis testing, correlation analysis, agreement testing, regression modeling, and survival analysis.",
+      "ja": "医学・臨床研究向けのオールインワン・ノーコード統計解析プラットフォーム —— 記述統計、仮説検定、相関分析、一致性検定、回帰モデリング、生存解析の完全なワークフローを網羅。"
+    },
+    {
+      "cn": "功能模块",
+      "en": "Modules",
+      "ja": "機能モジュール"
+    },
+    {
+      "cn": "统计检验方法",
+      "en": "Statistical Methods",
+      "ja": "統計検定手法"
+    },
+    {
+      "cn": "内置数据观测数",
+      "en": "Built-in Observations",
+      "ja": "組込データ観測数"
+    },
+    {
+      "cn": "内置数据变量数",
+      "en": "Built-in Variables",
+      "ja": "組込データ変数数"
+    },
+    {
+      "cn": "回归与生存分析",
+      "en": "Regression & Survival",
+      "ja": "回帰・生存解析"
+    },
+    {
+      "cn": "直方图、箱线图、密度图；均值、中位数、标准差等汇总指标",
+      "en": "Histograms, boxplots, density plots; means, medians, SDs and other summaries",
+      "ja": "ヒストグラム、箱ひげ図、密度図；平均値、中央値、標準偏差などの要約指標"
+    },
+    {
+      "cn": "卡方检验、Fisher精确检验、McNemar检验、分层CMH检验等",
+      "en": "Chi-square, Fisher's exact, McNemar, stratified CMH tests, and more",
+      "ja": "カイ二乗検定、Fisher正確検定、McNemar検定、層別CMH検定など"
+    },
+    {
+      "cn": "t检验、ANOVA、Mann-Whitney U、Kruskal-Wallis及事后比较",
+      "en": "t-tests, ANOVA, Mann-Whitney U, Kruskal-Wallis, and post-hoc comparisons",
+      "ja": "t検定、ANOVA、Mann-Whitney U、Kruskal-Wallis検定、事後比較"
+    },
+    {
+      "cn": "Pearson/Spearman/Kendall相关、偏相关、热力图与散点图",
+      "en": "Pearson/Spearman/Kendall correlation, partial correlation, heatmaps, scatter plots",
+      "ja": "Pearson/Spearman/Kendall相関、偏相関、ヒートマップ、散布図"
+    },
+    {
+      "cn": "Cronbach's α、Cohen/Fleiss Kappa、ICC、Bland-Altman分析",
+      "en": "Cronbach's α, Cohen/Fleiss Kappa, ICC, Bland-Altman analysis",
+      "ja": "Cronbach's α、Cohen/Fleiss Kappa、ICC、Bland-Altman分析"
+    },
+    {
+      "cn": "线性/逻辑/Cox回归，森林图、列线图、生存曲线等",
+      "en": "Linear/Logistic/Cox regression, forest plots, nomograms, survival curves",
+      "ja": "線形/ロジスティック/Cox回帰、フォレストプロット、ノモグラム、生存曲線"
+    },
+    {
+      "cn": "快速入门",
+      "en": "Quick Start",
+      "ja": "クイックスタート"
+    },
+    {
+      "cn": "选择模块",
+      "en": "Choose Module",
+      "ja": "モジュール選択"
+    },
+    {
+      "cn": "从左侧菜单或上方卡片选择分析类型",
+      "en": "Pick an analysis type from the sidebar menu or the cards above",
+      "ja": "左サイドメニューまたは上部カードから分析タイプを選択"
+    },
+    {
+      "cn": "加载数据",
+      "en": "Load Data",
+      "ja": "データ読込"
+    },
+    {
+      "cn": "上传CSV/TSV/Excel文件，或使用内置示例数据",
+      "en": "Upload CSV/TSV/Excel files, or use the built-in sample datasets",
+      "ja": "CSV/TSV/Excelファイルをアップロード、または組込サンプルを使用"
+    },
+    {
+      "cn": "设置参数",
+      "en": "Set Parameters",
+      "ja": "パラメータ設定"
+    },
+    {
+      "cn": "选择变量、设定显著性水平与分析选项",
+      "en": "Select variables, set the significance level and analysis options",
+      "ja": "変数を選び、有意水準と分析オプションを設定"
+    },
+    {
+      "cn": "查看结果",
+      "en": "View Results",
+      "ja": "結果確認"
+    },
+    {
+      "cn": "统计表格、交互图表、自动结果解读，支持导出",
+      "en": "Statistical tables, interactive charts, auto-generated interpretation, with export",
+      "ja": "統計表、インタラクティブ図、自動結果解釈、エクスポート対応"
+    },
+    {
+      "cn": "平台亮点",
+      "en": "Platform Highlights",
+      "ja": "プラットフォームの特徴"
+    },
+    {
+      "cn": "零代码操作：全程图形界面交互，无需编写任何代码，降低统计分析门槛",
+      "en": "Zero-code: fully GUI-based interaction, no programming required, lowering the barrier to statistical analysis",
+      "ja": "ノーコード操作：完全GUIベースで、プログラミング不要、統計解析のハードルを大幅に下げる"
+    },
+    {
+      "cn": "智能检测：自动进行正态性检验（Shapiro-Wilk）与方差齐性检测（Levene），推荐最合适的统计方法",
+      "en": "Smart detection: automatic normality tests (Shapiro-Wilk) and variance homogeneity tests (Levene), recommending the most appropriate method",
+      "ja": "スマート検出：正規性検定（Shapiro-Wilk）と分散の等質性検定（Levene）を自動実行し、最適な手法を推奨"
+    },
+    {
+      "cn": "中文解读：每项检验均附带结构化中文结果解读，帮助临床研究人员快速理解统计含义",
+      "en": "Plain-language interpretation: each test includes structured result interpretation, helping clinical researchers quickly grasp the statistical meaning",
+      "ja": "結果解釈：各検定に構造化された結果解説を付属し、臨床研究者が統計的意味を素早く理解できるよう支援"
+    },
+    {
+      "cn": "出版级图表：支持自定义配色、主题与透明度，可直接导出高清PDF/PNG用于学术论文",
+      "en": "Publication-quality graphics: custom colors, themes and transparency, exportable as high-resolution PDF/PNG for academic papers",
+      "ja": "出版品質のグラフ：カラー、テーマ、透明度のカスタマイズに対応、高解像度PDF/PNGとしてエクスポート可能"
+    },
+    {
+      "cn": "一站式覆盖：从描述统计、假设检验到回归建模与生存分析，全面覆盖临床研究常用统计方法",
+      "en": "All-in-one coverage: from descriptive statistics and hypothesis testing to regression modeling and survival analysis, covering common methods in clinical research",
+      "ja": "オールインワン：記述統計・仮説検定から回帰モデル・生存解析まで、臨床研究で常用される手法を網羅"
+    },
+    {
+      "cn": "可复现分析：支持数据导入导出，统计结果可下载为Excel/CSV，方便审稿复现与同行验证",
+      "en": "Reproducible analysis: import/export support, results downloadable as Excel/CSV, facilitating peer review and verification",
+      "ja": "再現可能な解析：データの入出力に対応し、結果をExcel/CSVでダウンロード可能、査読時の再現や同僚による検証が容易"
+    },
+    {
+      "cn": "更新日志",
+      "en": "Changelog",
+      "ja": "更新履歴"
+    },
+    {
+      "cn": "v0.1.0",
+      "en": "v0.1.0",
+      "ja": "v0.1.0"
+    },
+    {
+      "cn": " — 2025年6月 · 初始测试版",
+      "en": " — June 2025 · Initial Beta",
+      "ja": " — 2025年6月 · 初期ベータ版"
+    },
+    {
+      "cn": "描述性统计模块：直方图、箱线图、密度图，均值/中位数/标准差等汇总指标",
+      "en": "Descriptive module: histograms, boxplots, density plots; means/medians/SDs and other summaries",
+      "ja": "記述統計モジュール：ヒストグラム、箱ひげ図、密度図、平均/中央値/SDなどの要約指標"
+    },
+    {
+      "cn": "定性资料分析模块：Pearson卡方、校正卡方、Fisher精确、McNemar、CMH分层、趋势卡方等8种检验",
+      "en": "Categorical module: Pearson, corrected, Fisher's exact, McNemar, CMH, trend chi-square — 8 tests in total",
+      "ja": "質的データモジュール：Pearson、補正、Fisher正確、McNemar、CMH、傾向カイ二乗など8種類の検定"
+    },
+    {
+      "cn": "定量资料分析模块：独立/配对t检验、ANOVA、Mann-Whitney U、Kruskal-Wallis及事后比较",
+      "en": "Quantitative module: independent/paired t-tests, ANOVA, Mann-Whitney U, Kruskal-Wallis, with post-hoc comparisons",
+      "ja": "量的データモジュール：独立/対応t検定、ANOVA、Mann-Whitney U、Kruskal-Wallis検定、事後比較"
+    },
+    {
+      "cn": "相关性分析模块：Pearson/Spearman/Kendall相关、偏相关分析、热力图与散点图",
+      "en": "Correlation module: Pearson/Spearman/Kendall correlation, partial correlation, heatmaps, scatter plots",
+      "ja": "相関モジュール：Pearson/Spearman/Kendall相関、偏相関分析、ヒートマップ、散布図"
+    },
+    {
+      "cn": "一致性检验模块：Cronbach's α、Cohen/Fleiss Kappa、ICC、Bland-Altman分析",
+      "en": "Consistency module: Cronbach's α, Cohen/Fleiss Kappa, ICC, Bland-Altman analysis",
+      "ja": "一致性モジュール：Cronbach's α、Cohen/Fleiss Kappa、ICC、Bland-Altman分析"
+    },
+    {
+      "cn": "回归与生存分析模块：线性/Logistic/Cox回归，森林图、列线图、生存曲线（基于bregr包）",
+      "en": "Regression/survival module: linear/logistic/Cox regression, forest plots, nomograms, survival curves (powered by bregr)",
+      "ja": "回帰・生存モジュール：線形/ロジスティック/Cox回帰、フォレストプロット、ノモグラム、生存曲線（bregrパッケージ使用）"
+    },
+    {
+      "cn": "自定义配色系统与多种图表主题，支持导出高清图表",
+      "en": "Custom color system and multiple chart themes, supporting high-resolution export",
+      "ja": "カスタム配色システムと多様なテーマに対応、高解像度エクスポート可能"
+    },
+    {
+      "cn": "内置多个临床数据集用于演示与教学",
+      "en": "Multiple built-in clinical datasets for demonstration and teaching",
+      "ja": "デモ・教育用に複数の臨床データセットを内蔵"
+    },
+    {
+      "cn": "v0.2.0",
+      "en": "v0.2.0",
+      "ja": "v0.2.0"
+    },
+    {
+      "cn": " — 开发中",
+      "en": " — In Development",
+      "ja": " — 開発中"
+    },
+    {
+      "cn": "样本量计算与功效分析模块",
+      "en": "Sample size calculation and power analysis module",
+      "ja": "サンプルサイズ計算と検出力解析モジュール"
+    },
+    {
+      "cn": "分析报告自动生成（Word/PDF）",
+      "en": "Automatic analysis report generation (Word/PDF)",
+      "ja": "解析レポート自動生成（Word/PDF）"
+    },
+    {
+      "cn": "多语言界面支持",
+      "en": "Multi-language interface support",
+      "ja": "多言語インターフェース対応"
+    },
+    {
+      "cn": "问题反馈：davidyt@i.smu.edu.cn | luopeng@smu.edu.cn",
+      "en": "Feedback: davidyt@i.smu.edu.cn | luopeng@smu.edu.cn",
+      "ja": "お問い合わせ：davidyt@i.smu.edu.cn | luopeng@smu.edu.cn"
+    },
+    {
+      "cn": "更多信息请访问「关于页」· 支持通过反馈表单直接发送邮件",
+      "en": "Visit the About page for more · Send emails directly via the feedback form",
+      "ja": "詳細は「概要」ページを参照 · フィードバックフォームから直接メール送信可能"
+    },
+    {
+      "cn": "© 2025-2026 ESP-EasyStatsPlots · Southern Medical University · Powered by Weiyuntian Dai & Peng Luo",
+      "en": "© 2025-2026 ESP-EasyStatsPlots · Southern Medical University · Powered by Weiyuntian Dai & Peng Luo",
+      "ja": "© 2025-2026 ESP-EasyStatsPlots · 南方医科大学 · Powered by Weiyuntian Dai & Peng Luo"
+    },
+    {
+      "cn": "关于 ESP-EasyStatsPlots",
+      "en": "About ESP-EasyStatsPlots",
+      "ja": "ESP-EasyStatsPlotsについて"
+    },
+    {
+      "cn": "ESP（EasyStatsPlots）是一款面向医学与临床研究的零代码交互式统计分析平台，旨在帮助研究者高效完成从数据探索到统计建模的完整分析工作流。平台由南方医科大学罗鹏团队开发维护。",
+      "en": "ESP (EasyStatsPlots) is a zero-code interactive statistical analysis platform for medical and clinical research, designed to help researchers efficiently complete the entire workflow from data exploration to statistical modeling. The platform is developed and maintained by Prof. Peng Luo's team at Southern Medical University.",
+      "ja": "ESP（EasyStatsPlots）は、医学・臨床研究向けのノーコード対話型統計解析プラットフォームであり、研究者がデータ探索から統計モデリングまでの完全な解析ワークフローを効率的に完了できるよう設計されています。本プラットフォームは南方医科大学・羅鵬教授チームにより開発・運営されています。"
+    },
+    {
+      "cn": "项目愿景",
+      "en": "Vision",
+      "ja": "プロジェクトのビジョン"
+    },
+    {
+      "cn": "在医学研究中，统计分析往往需要较高的编程门槛。ESP 希望消除这一壁垒，让临床研究人员能够通过直观的图形界面完成专业级的统计分析，产出符合论文发表标准的图表和结果，同时保证分析的可复现性与科学严谨性。",
+      "en": "Statistical analysis in medical research often requires substantial programming skills. ESP aims to remove this barrier, enabling clinical researchers to perform professional-level statistical analysis through an intuitive graphical interface, producing publication-quality charts and results while ensuring reproducibility and scientific rigor.",
+      "ja": "医学研究において、統計解析にはしばしば高度なプログラミング能力が要求されます。ESPはこの障壁を取り除き、臨床研究者が直感的なGUIを通して専門的な統計解析を行い、論文発表水準の図表と結果を生み出すと同時に、再現性と科学的厳密性を確保することを目指しています。"
+    },
+    {
+      "cn": "技术栈",
+      "en": "Tech Stack",
+      "ja": "技術スタック"
+    },
+    {
+      "cn": " R Language",
+      "en": " R Language",
+      "ja": " R 言語"
+    },
+    {
+      "cn": "开发团队",
+      "en": "Development Team",
+      "ja": "開発チーム"
+    },
+    {
+      "cn": "戴魏云天（Weiyuntian Dai）",
+      "en": "Weiyuntian Dai",
+      "ja": "戴魏云天（Weiyuntian Dai）"
+    },
+    {
+      "cn": "主要开发者 · 负责平台架构设计、前后端开发与功能集成",
+      "en": "Lead developer · Platform architecture, full-stack development, feature integration",
+      "ja": "リード開発者 · プラットフォームアーキテクチャ設計、フルスタック開発、機能統合"
+    },
+    {
+      "cn": "卞佳睿（Jiarui Bian）",
+      "en": "Jiarui Bian",
+      "ja": "卞佳睿（Jiarui Bian）"
+    },
+    {
+      "cn": "主要开发者 · 负责平台前后端开发",
+      "en": "Lead developer · Platform full-stack development",
+      "ja": "リード開発者 · プラットフォームのフルスタック開発"
+    },
+    {
+      "cn": "罗鹏（Peng Luo）",
+      "en": "Peng Luo",
+      "ja": "羅鵬（Peng Luo）"
+    },
+    {
+      "cn": "指导教授 · 负责统计方法审核、研究方向指导与质量把控",
+      "en": "Supervising professor · Statistical methodology review, research guidance, quality assurance",
+      "ja": "指導教授 · 統計手法のレビュー、研究方向の指導、品質管理"
+    },
+    {
+      "cn": "机构",
+      "en": "Institution",
+      "ja": "所属機関"
+    },
+    {
+      "cn": "南方医科大学（Southern Medical University）",
+      "en": "Southern Medical University",
+      "ja": "南方医科大学（Southern Medical University）"
+    },
+    {
+      "cn": "版本历程",
+      "en": "Version History",
+      "ja": "バージョン履歴"
+    },
+    {
+      "cn": "2025年 · v0.1.0",
+      "en": "2025 · v0.1.0",
+      "ja": "2025年 · v0.1.0"
+    },
+    {
+      "cn": "初始测试版发布，完成全部 7 大分析模块（描述性统计、定性资料、定量资料、相关性、一致性、回归与生存分析），支持自定义配色主题与图表导出。",
+      "en": "Initial beta release with all 7 analysis modules (descriptive, categorical, quantitative, correlation, consistency, regression & survival), supporting custom color themes and chart export.",
+      "ja": "初期ベータ版リリース、7つの解析モジュール（記述統計、質的データ、量的データ、相関、一致性、回帰・生存）すべてを搭載、配色テーマのカスタマイズと図表エクスポートに対応。"
+    },
+    {
+      "cn": "开发中 · v0.2.0（计划）",
+      "en": "In Development · v0.2.0 (planned)",
+      "ja": "開発中 · v0.2.0（予定）"
+    },
+    {
+      "cn": "增加分析报告自动生成（Word/PDF），以及更完善的交互式数据清洗工具。",
+      "en": "Adding automatic analysis report generation (Word/PDF) and more robust interactive data cleaning tools.",
+      "ja": "解析レポート自動生成（Word/PDF）の追加、およびより充実した対話型データクリーニングツール。"
+    },
+    {
+      "cn": "远期规划",
+      "en": "Long-term Roadmap",
+      "ja": "長期計画"
+    },
+    {
+      "cn": "支持多语言切换、云端数据存储、协作分析功能，以及基于机器学习的预测建模模块。",
+      "en": "Multi-language switching, cloud data storage, collaborative analysis, and machine-learning-based predictive modeling.",
+      "ja": "多言語切替、クラウドストレージ、共同解析機能、機械学習ベースの予測モデリングモジュール。"
+    },
+    {
+      "cn": "许可与声明",
+      "en": "License & Disclaimer",
+      "ja": "ライセンスと免責事項"
+    },
+    {
+      "cn": "开源许可：",
+      "en": "Open-source license: ",
+      "ja": "オープンソースライセンス："
+    },
+    {
+      "cn": "本项目采用 MIT 许可证发布，欢迎学术研究与教学使用。",
+      "en": "This project is released under the MIT License. Academic research and teaching use are welcomed.",
+      "ja": "本プロジェクトはMITライセンスで公開されています。学術研究および教育目的での使用を歓迎します。"
+    },
+    {
+      "cn": "引用建议：",
+      "en": "Citation: ",
+      "ja": "引用方法："
+    },
+    {
+      "cn": "如在论文中使用本平台进行统计分析，请引用：Dai W, Luo P. ESP-EasyStatsPlots: An interactive statistical analysis platform for medical research. 2026.",
+      "en": "If you use this platform for statistical analysis in your paper, please cite: Dai W, Luo P. ESP-EasyStatsPlots: An interactive statistical analysis platform for medical research. 2026.",
+      "ja": "本プラットフォームを論文の統計解析に使用される場合、以下を引用してください：Dai W, Luo P. ESP-EasyStatsPlots: An interactive statistical analysis platform for medical research. 2026."
+    },
+    {
+      "cn": "免责声明：",
+      "en": "Disclaimer: ",
+      "ja": "免責事項："
+    },
+    {
+      "cn": "本平台仅供辅助统计分析参考，分析结果不构成临床诊断或治疗建议。用户应自行承担数据安全与分析结果的验证责任。",
+      "en": "This platform is provided for auxiliary statistical analysis reference only. Results do not constitute clinical diagnosis or treatment advice. Users are responsible for data security and result verification.",
+      "ja": "本プラットフォームは補助的な統計解析の参考に提供されており、解析結果は臨床診断や治療方針を構成するものではありません。ユーザーはデータの安全性および結果の検証について自己責任を負うものとします。"
+    },
+    {
+      "cn": "源代码：",
+      "en": "Source code: ",
+      "ja": "ソースコード："
+    },
+    {
+      "cn": "项目持续开发中，如有兴趣参与贡献，欢迎联系开发团队。",
+      "en": "The project is under active development. Contributions are welcome — please contact the development team.",
+      "ja": "プロジェクトは継続開発中です。コントリビューションにご興味のある方は、開発チームまでお問い合わせください。"
+    },
+    {
+      "cn": "意见反馈 · Feedback",
+      "en": "Feedback",
+      "ja": "フィードバック"
+    },
+    {
+      "cn": "如果您在使用过程中遇到问题、有功能建议或希望报告Bug，请通过以下表单发送反馈，我们将尽快回复。",
+      "en": "If you encounter issues, have feature suggestions, or want to report a bug, please send feedback via the form below. We will reply as soon as possible.",
+      "ja": "ご使用中に問題が発生した場合、機能の提案、またはバグ報告のご希望がございましたら、以下のフォームからフィードバックをお送りください。可能な限り早く返信いたします。"
+    },
+    {
+      "cn": "您的联系方式（邮箱 / 姓名）",
+      "en": "Your contact (email / name)",
+      "ja": "ご連絡先（メール / 氏名）"
+    },
+    {
+      "cn": "例如：zhangsan@example.com",
+      "en": "e.g. zhangsan@example.com",
+      "ja": "例：zhangsan@example.com"
+    },
+    {
+      "cn": "反馈类型",
+      "en": "Feedback type",
+      "ja": "フィードバックの種類"
+    },
+    {
+      "cn": "功能建议",
+      "en": "Feature request",
+      "ja": "機能提案"
+    },
+    {
+      "cn": "Bug报告",
+      "en": "Bug report",
+      "ja": "バグ報告"
+    },
+    {
+      "cn": "使用咨询",
+      "en": "Usage question",
+      "ja": "使用方法のお問い合わせ"
+    },
+    {
+      "cn": "其他",
+      "en": "Other",
+      "ja": "その他"
+    },
+    {
+      "cn": "反馈内容",
+      "en": "Feedback content",
+      "ja": "フィードバック内容"
+    },
+    {
+      "cn": "请在此输入您的意见或建议...",
+      "en": "Please enter your comments or suggestions here...",
+      "ja": "ここにご意見やご提案を入力してください..."
+    },
+    {
+      "cn": " 发送反馈",
+      "en": " Send Feedback",
+      "ja": " 送信"
+    },
+    {
+      "cn": " 请填写联系方式",
+      "en": " Please enter contact info",
+      "ja": " ご連絡先を入力してください"
+    },
+    {
+      "cn": " 请填写反馈内容",
+      "en": " Please enter feedback content",
+      "ja": " フィードバック内容を入力してください"
+    },
+    {
+      "cn": " 正在发送...",
+      "en": " Sending...",
+      "ja": " 送信中..."
+    },
+    {
+      "cn": " 反馈已成功发送，感谢您的宝贵意见！",
+      "en": " Feedback sent successfully. Thank you for your valuable input!",
+      "ja": " フィードバックを正常に送信しました。貴重なご意見をありがとうございます！"
+    },
+    {
+      "cn": " 发送失败，请稍后重试或直接发送邮件。错误：",
+      "en": " Send failed. Please retry later or email us directly. Error: ",
+      "ja": " 送信に失敗しました。後ほど再試行するか、直接メールでお送りください。エラー："
+    },
+    {
+      "cn": "© 2025-2026 ESP-EasyStatsPlots · Powered by Weiyuntian Dai & Peng Luo",
+      "en": "© 2025-2026 ESP-EasyStatsPlots · Powered by Weiyuntian Dai & Peng Luo",
+      "ja": "© 2025-2026 ESP-EasyStatsPlots · Powered by Weiyuntian Dai & Peng Luo"
+    },
+    {
+      "cn": "Southern Medical University · All Rights Reserved",
+      "en": "Southern Medical University · All Rights Reserved",
+      "ja": "南方医科大学 · All Rights Reserved"
+    },
+    {
+      "cn": "统计方法选择指南",
+      "en": "Statistical Method Selection Guide",
+      "ja": "統計手法選択ガイド"
+    },
+    {
+      "cn": "根据你的研究问题和数据类型，快速找到合适的统计分析方法 —— 所有方法均可在本平台直接完成。如需更多帮助，请在「关于页」提交反馈。",
+      "en": "Quickly find the appropriate statistical method based on your research question and data type — all methods can be performed directly on this platform. For more help, submit feedback on the About page.",
+      "ja": "研究課題とデータの種類に応じて適切な統計手法をすばやく見つけられます —— 全手法を本プラットフォーム上で直接実行可能。さらにサポートが必要な場合は「概要」ページからフィードバックをお送りください。"
+    },
+    {
+      "cn": "第一步：判断你的因变量类型",
+      "en": "Step 1: Identify your dependent variable type",
+      "ja": "ステップ1：従属変数の種類を判別"
+    },
+    {
+      "cn": "定量资料（连续型）",
+      "en": "Quantitative (continuous)",
+      "ja": "量的データ（連続型）"
+    },
+    {
+      "cn": "如：体重、血压值、年龄、实验室指标等可测量数值",
+      "en": "e.g. weight, blood pressure, age, lab values, and other measurable numeric data",
+      "ja": "例：体重、血圧、年齢、検査値などの測定可能な数値"
+    },
+    {
+      "cn": " 前往「定量资料分析」模块",
+      "en": " Go to the Quantitative Analysis module",
+      "ja": " 「量的データ分析」モジュールへ"
+    },
+    {
+      "cn": "定性资料（分类型）",
+      "en": "Categorical (qualitative)",
+      "ja": "質的データ（分類型）"
+    },
+    {
+      "cn": "如：性别、疾病分期（I/II/III/IV）、治愈/未治愈等分类变量",
+      "en": "e.g. sex, disease stage (I/II/III/IV), cured/not cured, and other categorical variables",
+      "ja": "例：性別、疾病ステージ（I/II/III/IV）、治癒/未治癒などの分類変数"
+    },
+    {
+      "cn": " 前往「定性资料分析」模块",
+      "en": " Go to the Categorical Analysis module",
+      "ja": " 「質的データ分析」モジュールへ"
+    },
+    {
+      "cn": "生存/时间事件数据",
+      "en": "Survival / time-to-event data",
+      "ja": "生存・時間-事象データ"
+    },
+    {
+      "cn": "如：总生存期、无进展生存期，含删失数据的随访资料",
+      "en": "e.g. overall survival, progression-free survival, follow-up data with censoring",
+      "ja": "例：全生存期間、無増悪生存期間、打ち切りを含む追跡データ"
+    },
+    {
+      "cn": " 前往「回归与生存分析」模块",
+      "en": " Go to the Regression & Survival module",
+      "ja": " 「回帰・生存解析」モジュールへ"
+    },
+    {
+      "cn": "定量资料：该用哪种检验？",
+      "en": "Quantitative data: which test should I use?",
+      "ja": "量的データ：どの検定を使うべきか？"
+    },
+    {
+      "cn": "研究设计",
+      "en": "Study design",
+      "ja": "研究デザイン"
+    },
+    {
+      "cn": "正态 + 方差齐",
+      "en": "Normal + equal variance",
+      "ja": "正規分布＋等分散"
+    },
+    {
+      "cn": "非正态/方差不齐",
+      "en": "Non-normal / unequal variance",
+      "ja": "非正規／不等分散"
+    },
+    {
+      "cn": "两组独立样本",
+      "en": "Two independent groups",
+      "ja": "2群独立標本"
+    },
+    {
+      "cn": "独立样本t检验",
+      "en": "Independent t-test",
+      "ja": "独立サンプルt検定"
+    },
+    {
+      "cn": "Mann-Whitney U",
+      "en": "Mann-Whitney U",
+      "ja": "Mann-Whitney U"
+    },
+    {
+      "cn": "两组配对样本",
+      "en": "Two paired groups",
+      "ja": "2群対応標本"
+    },
+    {
+      "cn": "配对样本t检验",
+      "en": "Paired t-test",
+      "ja": "対応サンプルt検定"
+    },
+    {
+      "cn": "Wilcoxon符号秩",
+      "en": "Wilcoxon signed-rank",
+      "ja": "Wilcoxon符号順位"
+    },
+    {
+      "cn": "三组及以上独立",
+      "en": "Three or more independent groups",
+      "ja": "3群以上の独立標本"
+    },
+    {
+      "cn": "单因素ANOVA",
+      "en": "One-way ANOVA",
+      "ja": "一元配置ANOVA"
+    },
+    {
+      "cn": "Kruskal-Wallis",
+      "en": "Kruskal-Wallis",
+      "ja": "Kruskal-Wallis"
+    },
+    {
+      "cn": " 平台会自动执行Shapiro-Wilk正态性检验和Levene方差齐性检验，并在结果解读中给出建议",
+      "en": " The platform automatically runs Shapiro-Wilk normality and Levene variance tests, and provides recommendations in the interpretation",
+      "ja": " 本プラットフォームはShapiro-Wilk正規性検定とLevene等分散検定を自動実行し、結果解釈にて推奨を提示します"
+    },
+    {
+      "cn": "定性资料：该用哪种检验？",
+      "en": "Categorical data: which test should I use?",
+      "ja": "質的データ：どの検定を使うべきか？"
+    },
+    {
+      "cn": "适用条件",
+      "en": "Conditions",
+      "ja": "適用条件"
+    },
+    {
+      "cn": "推荐方法",
+      "en": "Recommended method",
+      "ja": "推奨手法"
+    },
+    {
+      "cn": "两组独立，2×2表",
+      "en": "Two independent, 2×2 table",
+      "ja": "2群独立、2×2表"
+    },
+    {
+      "cn": "期望频数均≥5",
+      "en": "All expected counts ≥ 5",
+      "ja": "期待度数すべて ≥ 5"
+    },
+    {
+      "cn": "Pearson χ²检验",
+      "en": "Pearson χ² test",
+      "ja": "Pearson χ²検定"
+    },
+    {
+      "cn": "1≤期望频数<5",
+      "en": "1 ≤ expected count < 5",
+      "ja": "1 ≤ 期待度数 < 5"
+    },
+    {
+      "cn": "校正χ²检验",
+      "en": "Corrected χ² test",
+      "ja": "補正χ²検定"
+    },
+    {
+      "cn": "期望频数<1 或 n<40",
+      "en": "Expected count < 1 or n < 40",
+      "ja": "期待度数 < 1 または n < 40"
+    },
+    {
+      "cn": "Fisher精确检验",
+      "en": "Fisher's exact test",
+      "ja": "Fisher正確検定"
+    },
+    {
+      "cn": "配对设计",
+      "en": "Paired design",
+      "ja": "対応のあるデザイン"
+    },
+    {
+      "cn": "同一对象前后比较",
+      "en": "Before/after on same subject",
+      "ja": "同一対象の前後比較"
+    },
+    {
+      "cn": "McNemar检验",
+      "en": "McNemar test",
+      "ja": "McNemar検定"
+    },
+    {
+      "cn": "分层分析",
+      "en": "Stratified analysis",
+      "ja": "層別解析"
+    },
+    {
+      "cn": "存在混杂因素需分层",
+      "en": "Confounding requiring stratification",
+      "ja": "交絡があり層別が必要"
+    },
+    {
+      "cn": "CMH分层检验",
+      "en": "CMH stratified test",
+      "ja": "CMH層別検定"
+    },
+    {
+      "cn": "有序分类",
+      "en": "Ordinal categorical",
+      "ja": "順序カテゴリ"
+    },
+    {
+      "cn": "单/双向有序等级资料",
+      "en": "Single/double ordinal data",
+      "ja": "単／双方向順序データ"
+    },
+    {
+      "cn": "趋势χ²检验",
+      "en": "Trend χ² test",
+      "ja": "傾向χ²検定"
+    },
+    {
+      "cn": "数据特征",
+      "en": "Data characteristics",
+      "ja": "データ特性"
+    },
+    {
+      "cn": "两变量均连续+正态",
+      "en": "Both continuous + normal",
+      "ja": "両変数とも連続＋正規"
+    },
+    {
+      "cn": "Pearson r",
+      "en": "Pearson r",
+      "ja": "Pearson r"
+    },
+    {
+      "cn": "有序或非正态数据",
+      "en": "Ordinal or non-normal",
+      "ja": "順序または非正規"
+    },
+    {
+      "cn": "Spearman ρ",
+      "en": "Spearman ρ",
+      "ja": "Spearman ρ"
+    },
+    {
+      "cn": "小样本有序数据",
+      "en": "Small-sample ordinal",
+      "ja": "小標本の順序データ"
+    },
+    {
+      "cn": "Kendall τ",
+      "en": "Kendall τ",
+      "ja": "Kendall τ"
+    },
+    {
+      "cn": "控制第三方变量",
+      "en": "Controlling for a third variable",
+      "ja": "第三変数を制御"
+    },
+    {
+      "cn": "偏相关",
+      "en": "Partial correlation",
+      "ja": "偏相関"
+    },
+    {
+      "cn": "一致性/信度检验",
+      "en": "Agreement / Reliability",
+      "ja": "一致性／信頼性検定"
+    },
+    {
+      "cn": "场景",
+      "en": "Scenario",
+      "ja": "シナリオ"
+    },
+    {
+      "cn": "量表内部一致性",
+      "en": "Internal consistency of a scale",
+      "ja": "尺度の内的一貫性"
+    },
+    {
+      "cn": "Cronbach's α",
+      "en": "Cronbach's α",
+      "ja": "Cronbach's α"
+    },
+    {
+      "cn": "2人分类一致性",
+      "en": "Two-rater categorical agreement",
+      "ja": "2名評価者の分類一致性"
+    },
+    {
+      "cn": "Cohen's Kappa",
+      "en": "Cohen's Kappa",
+      "ja": "Cohen's Kappa"
+    },
+    {
+      "cn": "2人有序一致性",
+      "en": "Two-rater ordinal agreement",
+      "ja": "2名評価者の順序一致性"
+    },
+    {
+      "cn": "加权Kappa",
+      "en": "Weighted Kappa",
+      "ja": "重み付きKappa"
+    },
+    {
+      "cn": "多人分类一致性",
+      "en": "Multi-rater categorical",
+      "ja": "複数評価者の分類一致性"
+    },
+    {
+      "cn": "Fleiss' Kappa",
+      "en": "Fleiss' Kappa",
+      "ja": "Fleiss' Kappa"
+    },
+    {
+      "cn": "多人连续一致性",
+      "en": "Multi-rater continuous",
+      "ja": "複数評価者の連続一致性"
+    },
+    {
+      "cn": "ICC",
+      "en": "ICC",
+      "ja": "ICC"
+    },
+    {
+      "cn": "两方法连续比较",
+      "en": "Two-method continuous comparison",
+      "ja": "2手法の連続比較"
+    },
+    {
+      "cn": "Bland-Altman",
+      "en": "Bland-Altman",
+      "ja": "Bland-Altman"
+    },
+    {
+      "cn": "因变量类型",
+      "en": "Dependent variable type",
+      "ja": "従属変数の種類"
+    },
+    {
+      "cn": "连续型因变量",
+      "en": "Continuous dependent variable",
+      "ja": "連続型従属変数"
+    },
+    {
+      "cn": "线性回归",
+      "en": "Linear regression",
+      "ja": "線形回帰"
+    },
+    {
+      "cn": "二分类因变量",
+      "en": "Binary dependent variable",
+      "ja": "二値従属変数"
+    },
+    {
+      "cn": "Logistic回归",
+      "en": "Logistic regression",
+      "ja": "ロジスティック回帰"
+    },
+    {
+      "cn": "计数型因变量",
+      "en": "Count dependent variable",
+      "ja": "計数型従属変数"
+    },
+    {
+      "cn": "Poisson回归",
+      "en": "Poisson regression",
+      "ja": "Poisson回帰"
+    },
+    {
+      "cn": "生存时间+事件",
+      "en": "Time + event",
+      "ja": "生存時間＋事象"
+    },
+    {
+      "cn": "Cox回归",
+      "en": "Cox regression",
+      "ja": "Cox回帰"
+    },
+    {
+      "cn": "参数生存模型",
+      "en": "Parametric survival model",
+      "ja": "パラメトリック生存モデル"
+    },
+    {
+      "cn": "Survreg",
+      "en": "Survreg",
+      "ja": "Survreg"
+    },
+    {
+      "cn": "匹配病例对照",
+      "en": "Matched case-control",
+      "ja": "マッチドケースコントロール"
+    },
+    {
+      "cn": "条件Logistic",
+      "en": "Conditional logistic",
+      "ja": "条件付きロジスティック"
+    },
+    {
+      "cn": "临床研究常见场景 → 推荐方法",
+      "en": "Common Clinical Scenarios → Recommended Methods",
+      "ja": "臨床研究の典型シナリオ → 推奨手法"
+    },
+    {
+      "cn": "场景1：",
+      "en": "Scenario 1: ",
+      "ja": "シナリオ1："
+    },
+    {
+      "cn": "比较药物组与安慰剂组的血压下降值",
+      "en": "Compare blood pressure reduction between drug and placebo groups",
+      "ja": "薬剤群とプラセボ群の血圧低下値を比較"
+    },
+    {
+      "cn": " 独立样本t检验（正态）或 Mann-Whitney U（非正态）",
+      "en": " Independent t-test (normal) or Mann-Whitney U (non-normal)",
+      "ja": " 独立サンプルt検定（正規）または Mann-Whitney U（非正規）"
+    },
+    {
+      "cn": "场景2：",
+      "en": "Scenario 2: ",
+      "ja": "シナリオ2："
+    },
+    {
+      "cn": "比较三种手术方式的术后感染率（是/否）",
+      "en": "Compare postoperative infection rates (yes/no) across three surgical methods",
+      "ja": "3種類の手術方式における術後感染率（有/無）を比較"
+    },
+    {
+      "cn": " Pearson χ² 检验（期望频数≥5）或 Fisher 精确检验",
+      "en": " Pearson χ² test (expected counts ≥ 5) or Fisher's exact test",
+      "ja": " Pearson χ²検定（期待度数 ≥ 5）または Fisher正確検定"
+    },
+    {
+      "cn": "场景3：",
+      "en": "Scenario 3: ",
+      "ja": "シナリオ3："
+    },
+    {
+      "cn": "分析BMI与空腹血糖之间的关联强度",
+      "en": "Examine the strength of association between BMI and fasting glucose",
+      "ja": "BMIと空腹時血糖の関連強度を解析"
+    },
+    {
+      "cn": " Pearson 相关 + 散点图（正态）或 Spearman 相关（非正态）",
+      "en": " Pearson correlation + scatter plot (normal) or Spearman correlation (non-normal)",
+      "ja": " Pearson相関＋散布図（正規）または Spearman相関（非正規）"
+    },
+    {
+      "cn": "场景4：",
+      "en": "Scenario 4: ",
+      "ja": "シナリオ4："
+    },
+    {
+      "cn": "评估肿瘤分期、年龄等因素对总生存期的影响",
+      "en": "Assess the impact of tumor stage, age, and other factors on overall survival",
+      "ja": "腫瘍ステージや年齢などが全生存期間に与える影響を評価"
+    },
+    {
+      "cn": " Cox比例风险回归 + 生存曲线 + 森林图",
+      "en": " Cox proportional hazards regression + survival curves + forest plot",
+      "ja": " Cox比例ハザード回帰＋生存曲線＋フォレストプロット"
+    },
+    {
+      "cn": "场景5：",
+      "en": "Scenario 5: ",
+      "ja": "シナリオ5："
+    },
+    {
+      "cn": "两位放射科医生对CT影像分级的判读一致性",
+      "en": "Agreement between two radiologists on CT image grading",
+      "ja": "2名の放射線科医によるCT画像分級の判読一致性"
+    },
+    {
+      "cn": " 加权Kappa（有序分类）或 Cohen's Kappa（二分类）",
+      "en": " Weighted Kappa (ordinal) or Cohen's Kappa (binary)",
+      "ja": " 重み付きKappa（順序）または Cohen's Kappa（二値）"
+    },
+    {
+      "cn": "场景6：",
+      "en": "Scenario 6: ",
+      "ja": "シナリオ6："
+    },
+    {
+      "cn": "同一患者治疗前后的肿瘤标志物变化",
+      "en": "Tumor marker changes before/after treatment in the same patient",
+      "ja": "同一患者における治療前後の腫瘍マーカー変化"
+    },
+    {
+      "cn": " 配对t检验（正态）或 Wilcoxon 符号秩检验（非正态）",
+      "en": " Paired t-test (normal) or Wilcoxon signed-rank test (non-normal)",
+      "ja": " 対応t検定（正規）または Wilcoxon符号順位検定（非正規）"
+    },
+    {
+      "cn": "常见问题 FAQ",
+      "en": "FAQ",
+      "ja": "よくある質問 FAQ"
+    },
+    {
+      "cn": "Q1: 支持哪些数据格式？",
+      "en": "Q1: Which data formats are supported?",
+      "ja": "Q1: 対応データ形式は？"
+    },
+    {
+      "cn": "平台支持 CSV、TSV（制表符分隔文本）和 Excel（.xls / .xlsx）格式。上传前请确保文件第一行为变量名（表头）。",
+      "en": "The platform supports CSV, TSV (tab-separated), and Excel (.xls / .xlsx) formats. Please make sure the first row contains the variable names (header) before uploading.",
+      "ja": "CSV、TSV（タブ区切り）、Excel（.xls / .xlsx）形式に対応しています。アップロード前に1行目が変数名（ヘッダ）であることを確認してください。"
+    },
+    {
+      "cn": "Q2: 数据中有缺失值怎么办？",
+      "en": "Q2: What if my data has missing values?",
+      "ja": "Q2: 欠損値がある場合は？"
+    },
+    {
+      "cn": "平台提供多种缺失值处理方式：不处理、均值填充、中位数填充、删除缺失值行。不同模块可根据分析需要独立选择处理方式。",
+      "en": "Multiple missing-value strategies are provided: none, mean imputation, median imputation, or row deletion. Each module can independently choose its own strategy.",
+      "ja": "複数の欠損値処理方法を提供しています：処理なし、平均値補完、中央値補完、欠損行削除。モジュールごとに独立して選択可能です。"
+    },
+    {
+      "cn": "Q3: 图表可以自定义样式吗？",
+      "en": "Q3: Can charts be customized?",
+      "ja": "Q3: 図のスタイルはカスタマイズできますか？"
+    },
+    {
+      "cn": "可以。各模块均支持自定义配色（多色选择器）、透明度、字体大小和图表主题（经典/简约/暗色/灰色），并可导出为高清 PNG 或矢量 PDF。",
+      "en": "Yes. All modules support custom colors (multi-color picker), transparency, font sizes, and themes (classic / minimal / dark / gray), and can export to high-resolution PNG or vector PDF.",
+      "ja": "はい。各モジュールはカラー（複数選択）、透明度、フォントサイズ、テーマ（クラシック／シンプル／ダーク／グレー）のカスタマイズに対応し、高解像度PNGまたはベクターPDFとしてエクスポート可能です。"
+    },
+    {
+      "cn": "Q4: 如何选择合适的统计检验方法？",
+      "en": "Q4: How do I pick the right statistical test?",
+      "ja": "Q4: 適切な統計検定の選び方は？"
+    },
+    {
+      "cn": "请参考上方的速查表。核心思路：先确定因变量类型（定量/定性/生存时间），再根据样本数、是否配对、是否满足正态性等条件选择方法。平台也会自动检测并给出建议。",
+      "en": "Refer to the lookup tables above. Core idea: first identify the dependent-variable type (quantitative / categorical / survival), then choose a method based on sample size, pairing, normality, etc. The platform also auto-detects and offers suggestions.",
+      "ja": "上記の早見表を参照してください。基本的な考え方：まず従属変数の種類（量的／質的／生存時間）を確認し、次にサンプル数、対応の有無、正規性などに基づいて手法を選びます。本プラットフォームは自動検出と推奨も提供します。"
+    },
+    {
+      "cn": "Q5: 分析结果可以导出吗？",
+      "en": "Q5: Can analysis results be exported?",
+      "ja": "Q5: 解析結果はエクスポートできますか？"
+    },
+    {
+      "cn": "可以。统计结果表格可导出为 Excel/CSV，图表可导出为 PNG（位图）或 PDF（矢量图），方便直接用于论文投稿。",
+      "en": "Yes. Result tables can be exported as Excel/CSV, and charts as PNG (raster) or PDF (vector), suitable for direct paper submission.",
+      "ja": "はい。結果表はExcel/CSV、図はPNG（ビットマップ）またはPDF（ベクター）としてエクスポートでき、論文投稿にそのまま利用可能です。"
+    },
+    {
+      "cn": "Q6: 遇到问题或有建议怎么反馈？",
+      "en": "Q6: How do I report issues or give suggestions?",
+      "ja": "Q6: 問題報告や提案の方法は？"
+    },
+    {
+      "cn": "请前往「关于页」底部的意见反馈表单提交反馈，或直接发送邮件至 davidyt@i.smu.edu.cn，我们会尽快回复。",
+      "en": "Please use the feedback form at the bottom of the About page, or email davidyt@i.smu.edu.cn directly. We will respond as soon as possible.",
+      "ja": "「概要」ページ下部のフィードバックフォームから送信していただくか、davidyt@i.smu.edu.cn まで直接メールをお送りください。可能な限り迅速に返信いたします。"
+    },
+    {
+      "cn": "AI 智能助手 —— 帮你找到合适的分析模块",
+      "en": "AI Assistant — Find the right module for you",
+      "ja": "AIアシスタント —— 最適な解析モジュールへご案内"
+    },
+    {
+      "cn": "不确定该用哪个模块？回答以下几个简单问题，AI 助手将根据你的研究场景推荐最合适的统计分析方法，并引导你前往对应模块。你也可以直接在下方聊天框中描述你的研究问题。",
+      "en": "Not sure which module to use? Answer a few simple questions and the AI assistant will recommend the most suitable statistical method and guide you to the right module. You can also describe your research question directly in the chat box below.",
+      "ja": "どのモジュールを使うか迷っていますか？以下の簡単な質問にお答えください。AIアシスタントが研究シナリオに基づいて最適な統計手法を推奨し、対応モジュールへご案内します。下のチャット欄に研究課題を直接記述することも可能です。"
+    },
+    {
+      "cn": "第1步：你的研究目的是什么？",
+      "en": "Step 1: What is your research goal?",
+      "ja": "ステップ1：研究目的は何ですか？"
+    },
+    {
+      "cn": "比较不同组之间的差异（如治疗组 vs 对照组）",
+      "en": "Compare differences between groups (e.g. treatment vs control)",
+      "ja": "群間の差を比較（例：治療群 vs 対照群）"
+    },
+    {
+      "cn": "探索变量之间的关联或相关性",
+      "en": "Explore associations or correlations between variables",
+      "ja": "変数間の関連や相関を探索"
+    },
+    {
+      "cn": "评估测量工具或评定者的一致性/信度",
+      "en": "Evaluate the consistency/reliability of measurement tools or raters",
+      "ja": "測定ツールや評価者の一致性／信頼性を評価"
+    },
+    {
+      "cn": "建立预测模型或分析危险因素（回归分析）",
+      "en": "Build predictive models or identify risk factors (regression)",
+      "ja": "予測モデル構築またはリスク因子の解析（回帰）"
+    },
+    {
+      "cn": "分析生存时间或事件发生（生存分析）",
+      "en": "Analyze survival time or event occurrence (survival analysis)",
+      "ja": "生存期間または事象発生の解析（生存解析）"
+    },
+    {
+      "cn": "对数据做基本的描述和探索",
+      "en": "Basic description and exploration of data",
+      "ja": "データの基本的な記述と探索"
+    },
+    {
+      "cn": "下一步",
+      "en": "Next",
+      "ja": "次へ"
+    },
+    {
+      "cn": "上一步",
+      "en": "Back",
+      "ja": "前へ"
+    },
+    {
+      "cn": "获取推荐",
+      "en": "Get Recommendation",
+      "ja": "推奨を取得"
+    },
+    {
+      "cn": "重新选择",
+      "en": "Restart",
+      "ja": "やり直し"
+    },
+    {
+      "cn": "AI 对话助手",
+      "en": "AI Chat Assistant",
+      "ja": "AI対話アシスタント"
+    },
+    {
+      "cn": "你可以直接用自然语言描述你的研究问题，AI 助手会为你推荐合适的分析模块和方法。",
+      "en": "Describe your research question in plain language and the AI assistant will recommend a suitable module and method.",
+      "ja": "自然言語で研究課題を記述すれば、AIアシスタントが適切なモジュールと手法を推奨します。"
+    },
+    {
+      "cn": "发送",
+      "en": "Send",
+      "ja": "送信"
+    },
+    {
+      "cn": "清空对话",
+      "en": "Clear chat",
+      "ja": "対話をクリア"
+    },
+    {
+      "cn": "根据问卷选择自动分析",
+      "en": "Auto-analyze based on questionnaire",
+      "ja": "問診に基づき自動解析"
+    },
+    {
+      "cn": "参数设置",
+      "en": "Settings",
+      "ja": "パラメータ設定"
+    },
+    {
+      "cn": "图像自定义与下载",
+      "en": "Plot Customization & Download",
+      "ja": "グラフ設定・ダウンロード"
+    },
+    {
+      "cn": "颜色选择",
+      "en": "Color Selection",
+      "ja": "カラー選択"
+    },
+    {
+      "cn": "透明度",
+      "en": "Transparency",
+      "ja": "透明度"
+    },
+    {
+      "cn": "字体大小",
+      "en": "Font Size",
+      "ja": "フォントサイズ"
+    },
+    {
+      "cn": "图表主题",
+      "en": "Plot Theme",
+      "ja": "グラフテーマ"
+    },
+    {
+      "cn": "保存格式",
+      "en": "Save Format",
+      "ja": "保存形式"
+    },
+    {
+      "cn": "图形宽度(px)",
+      "en": "Width (px)",
+      "ja": "幅 (px)"
+    },
+    {
+      "cn": "图形高度(px)",
+      "en": "Height (px)",
+      "ja": "高さ (px)"
+    },
+    {
+      "cn": "宽度(px)",
+      "en": "Width (px)",
+      "ja": "幅 (px)"
+    },
+    {
+      "cn": "高度(px)",
+      "en": "Height (px)",
+      "ja": "高さ (px)"
+    },
+    {
+      "cn": "选择要保存的图形",
+      "en": "Choose a plot to save",
+      "ja": "保存するグラフを選択"
+    },
+    {
+      "cn": "保存图形",
+      "en": "Save Plot",
+      "ja": "グラフを保存"
+    },
+    {
+      "cn": "数据预览",
+      "en": "Data Preview",
+      "ja": "データプレビュー"
+    },
+    {
+      "cn": "选择数据源",
+      "en": "Data Source",
+      "ja": "データソース"
+    },
+    {
+      "cn": "内置数据集",
+      "en": "Built-in Datasets",
+      "ja": "組込データセット"
+    },
+    {
+      "cn": "选择内置数据集",
+      "en": "Choose a Built-in Dataset",
+      "ja": "組込データセットを選択"
+    },
+    {
+      "cn": "加载内置数据集",
+      "en": "Load Built-in Dataset",
+      "ja": "組込データセットを読込"
+    },
+    {
+      "cn": "上传文件",
+      "en": "Upload File",
+      "ja": "ファイルアップロード"
+    },
+    {
+      "cn": "上传CSV/TSV/Excel 数据",
+      "en": "Upload CSV / TSV / Excel data",
+      "ja": "CSV / TSV / Excel データをアップロード"
+    },
+    {
+      "cn": "上传定性分析数据集",
+      "en": "Upload Categorical Dataset",
+      "ja": "質的データセットをアップロード"
+    },
+    {
+      "cn": "上传 CSV/TSV 数据",
+      "en": "Upload CSV / TSV data",
+      "ja": "CSV / TSV データをアップロード"
+    },
+    {
+      "cn": "文件包含表头",
+      "en": "File contains header",
+      "ja": "ファイルにヘッダ行を含む"
+    },
+    {
+      "cn": "分隔符",
+      "en": "Separator",
+      "ja": "区切り文字"
+    },
+    {
+      "cn": "逗号",
+      "en": "Comma",
+      "ja": "カンマ"
+    },
+    {
+      "cn": "分号",
+      "en": "Semicolon",
+      "ja": "セミコロン"
+    },
+    {
+      "cn": "制表符",
+      "en": "Tab",
+      "ja": "タブ"
+    },
+    {
+      "cn": "缺失值处理方式",
+      "en": "Missing-value Handling",
+      "ja": "欠損値の処理"
+    },
+    {
+      "cn": "不处理",
+      "en": "Keep as-is",
+      "ja": "処理しない"
+    },
+    {
+      "cn": "均值填充",
+      "en": "Mean imputation",
+      "ja": "平均値補完"
+    },
+    {
+      "cn": "中位数填充",
+      "en": "Median imputation",
+      "ja": "中央値補完"
+    },
+    {
+      "cn": "删除缺失值",
+      "en": "Drop missing rows",
+      "ja": "欠損行を削除"
+    },
+    {
+      "cn": "选择分析变量（可多选）",
+      "en": "Select variables (multi-select)",
+      "ja": "解析変数を選択（複数可）"
+    },
+    {
+      "cn": "应用设置",
+      "en": "Apply Settings",
+      "ja": "設定を適用"
+    },
+    {
+      "cn": "重置图表",
+      "en": "Reset",
+      "ja": "リセット"
+    },
+    {
+      "cn": "保存统计结果为Excel",
+      "en": "Save Results as Excel",
+      "ja": "結果をExcelで保存"
+    },
+    {
+      "cn": "经典",
+      "en": "Classic",
+      "ja": "クラシック"
+    },
+    {
+      "cn": "简约",
+      "en": "Minimal",
+      "ja": "シンプル"
+    },
+    {
+      "cn": "暗色",
+      "en": "Dark",
+      "ja": "ダーク"
+    },
+    {
+      "cn": "灰色",
+      "en": "Gray",
+      "ja": "グレー"
+    },
+    {
+      "cn": "直方图",
+      "en": "Histogram",
+      "ja": "ヒストグラム"
+    },
+    {
+      "cn": "箱线图",
+      "en": "Boxplot",
+      "ja": "箱ひげ図"
+    },
+    {
+      "cn": "密度图",
+      "en": "Density",
+      "ja": "密度図"
+    },
+    {
+      "cn": "平均值",
+      "en": "Mean",
+      "ja": "平均値"
+    },
+    {
+      "cn": "中位数",
+      "en": "Median",
+      "ja": "中央値"
+    },
+    {
+      "cn": "方差",
+      "en": "Variance",
+      "ja": "分散"
+    },
+    {
+      "cn": "标准差",
+      "en": "SD",
+      "ja": "標準偏差"
+    },
+    {
+      "cn": "最小值",
+      "en": "Min",
+      "ja": "最小値"
+    },
+    {
+      "cn": "最大值",
+      "en": "Max",
+      "ja": "最大値"
+    },
+    {
+      "cn": "四分位距",
+      "en": "IQR",
+      "ja": "四分位範囲"
+    },
+    {
+      "cn": "描述性统计模块",
+      "en": "Descriptive Statistics Module",
+      "ja": "記述統計モジュール"
+    },
+    {
+      "cn": "对数值型变量进行集中趋势、离散程度与分布形态的探索",
+      "en": "Explore central tendency, dispersion and distribution shape of numeric variables",
+      "ja": "数値変数の中心傾向・ばらつき・分布形状を探索"
+    },
+    {
+      "cn": "在左侧「参数设置」中选择内置数据集或上传文件，支持 ",
+      "en": "In the left Settings panel, choose a built-in dataset or upload a file. Supported: ",
+      "ja": "左側「パラメータ設定」で組込データセットを選択するかファイルをアップロード。対応形式： "
+    },
+    {
+      "cn": "。上传文件可设置表头、分隔符与缺失值处理方式，点击「加载数据」完成导入。",
+      "en": ". For uploads, configure the header, separator and missing-value handling, then click Load Data.",
+      "ja": "。アップロード時はヘッダ、区切り文字、欠損値処理を設定してから「データを読込」をクリック。"
+    },
+    {
+      "cn": "选择分析变量",
+      "en": "Select Variables",
+      "ja": "解析変数を選択"
+    },
+    {
+      "cn": "在「选择分析变量」下拉框中勾选希望分析的数值型变量（支持多选，默认排除",
+      "en": "In the variable selector, tick the numeric variables you want to analyze (multi-select; ",
+      "ja": "「解析変数を選択」のドロップダウンで対象数値変数にチェック（複数選択可、既定では "
+    },
+    {
+      "cn": "）。",
+      "en": " is excluded by default).",
+      "ja": " は既定で除外）。"
+    },
+    {
+      "cn": "点击「应用设置」按钮刷新右侧的统计指标卡和可视化图表。",
+      "en": "Click Apply Settings to refresh the metric cards and charts on the right.",
+      "ja": "「設定を適用」をクリックして右側の指標カードとグラフを更新。"
+    },
+    {
+      "cn": "右侧顶部以数值卡展示均值、中位数、方差、标准差、最小值、最大值与四分位距；下方通过不同标签切换数据预览 / 直方图 / 箱线图 / 密度图。",
+      "en": "Top-right value cards show mean, median, variance, SD, min, max and IQR; tabs below switch between data preview, histogram, boxplot and density plot.",
+      "ja": "右上の数値カードに平均値・中央値・分散・標準偏差・最小値・最大値・四分位範囲を表示。下部タブでデータプレビュー／ヒストグラム／箱ひげ図／密度図を切替。"
+    },
+    {
+      "cn": "自定义图形",
+      "en": "Customize Plot",
+      "ja": "グラフのカスタマイズ"
+    },
+    {
+      "cn": "在「图像自定义与下载」中调整颜色、透明度、字体和主题，实时预览效果。",
+      "en": "Adjust color, transparency, font and theme in the customization panel for live preview.",
+      "ja": "「グラフ設定・ダウンロード」で色・透明度・フォント・テーマを調整しリアルタイム確認。"
+    },
+    {
+      "cn": "保存结果",
+      "en": "Save Results",
+      "ja": "結果を保存"
+    },
+    {
+      "cn": "「保存统计结果为 Excel」可导出描述性统计表；选择图形类型与输出格式后点击「保存图形」即可下载 ",
+      "en": "Save Results as Excel exports the descriptive table; select the plot and format then click Save Plot to download a ",
+      "ja": "「結果をExcelで保存」で記述統計表をエクスポート、グラフと形式を選んで「グラフを保存」をクリックで "
+    },
+    {
+      "cn": " 文件。",
+      "en": " file.",
+      "ja": " ファイルをダウンロード。"
+    },
+    {
+      "cn": "提示：",
+      "en": "Tip: ",
+      "ja": "ヒント："
+    },
+    {
+      "cn": " 若需要重置本模块所有参数，点击左侧底部「重置图表」按钮即可恢复默认状态。",
+      "en": " To reset all parameters in this module, click Reset at the bottom of the left panel.",
+      "ja": " 本モジュールのすべてのパラメータをリセットするには、左下の「リセット」をクリック。"
+    },
+    {
+      "cn": "变量选择",
+      "en": "Variable Selection",
+      "ja": "変数選択"
+    },
+    {
+      "cn": "选择因变量（结局变量）",
+      "en": "Dependent variable (outcome)",
+      "ja": "従属変数（アウトカム）"
+    },
+    {
+      "cn": "选择自变量（分组变量）",
+      "en": "Independent variable (grouping)",
+      "ja": "独立変数（群分け）"
+    },
+    {
+      "cn": "选择分层变量（可选）",
+      "en": "Stratification variable (optional)",
+      "ja": "層別変数（任意）"
+    },
+    {
+      "cn": "执行检验",
+      "en": "Run Tests",
+      "ja": "検定を実行"
+    },
+    {
+      "cn": "有序变量设置",
+      "en": "Ordered Factor Setup",
+      "ja": "順序因子の設定"
+    },
+    {
+      "cn": "选择要设为有序的变量",
+      "en": "Variable to set as ordered",
+      "ja": "順序化する変数を選択"
+    },
+    {
+      "cn": "请输入水平顺序（英文逗号分隔）",
+      "en": "Enter level order (comma-separated)",
+      "ja": "水準順序を入力（カンマ区切り）"
+    },
+    {
+      "cn": "例如: 不满意, 一般, 满意",
+      "en": "e.g. low, medium, high",
+      "ja": "例：不満, 普通, 満足"
+    },
+    {
+      "cn": "应用有序设置",
+      "en": "Apply Ordered",
+      "ja": "順序を適用"
+    },
+    {
+      "cn": "重置所有有序",
+      "en": "Reset Ordered",
+      "ja": "順序をリセット"
+    },
+    {
+      "cn": "重置分析",
+      "en": "Reset Analysis",
+      "ja": "解析をリセット"
+    },
+    {
+      "cn": "重置数据",
+      "en": "Reset Data",
+      "ja": "データをリセット"
+    },
+    {
+      "cn": "热力图设置",
+      "en": "Heatmap Settings",
+      "ja": "ヒートマップ設定"
+    },
+    {
+      "cn": "显示数值",
+      "en": "Show values",
+      "ja": "数値を表示"
+    },
+    {
+      "cn": "配色方案",
+      "en": "Color palette",
+      "ja": "カラーパレット"
+    },
+    {
+      "cn": "薄荷绿",
+      "en": "Mint",
+      "ja": "ミント"
+    },
+    {
+      "cn": "樱花粉",
+      "en": "Cherry",
+      "ja": "サクラ"
+    },
+    {
+      "cn": "海洋蓝",
+      "en": "Ocean",
+      "ja": "オーシャン"
+    },
+    {
+      "cn": "薰衣草紫",
+      "en": "Lavender",
+      "ja": "ラベンダー"
+    },
+    {
+      "cn": "珊瑚橙",
+      "en": "Coral",
+      "ja": "コーラル"
+    },
+    {
+      "cn": "应用图表设置",
+      "en": "Apply Plot Settings",
+      "ja": "グラフ設定を適用"
+    },
+    {
+      "cn": "保存检验结果为Excel",
+      "en": "Save Test Results as Excel",
+      "ja": "検定結果をExcelで保存"
+    },
+    {
+      "cn": "McNemar 检验图",
+      "en": "McNemar Plot",
+      "ja": "McNemar プロット"
+    },
+    {
+      "cn": "Pearson 卡方图",
+      "en": "Pearson χ² Plot",
+      "ja": "Pearson χ² プロット"
+    },
+    {
+      "cn": "校正卡方图",
+      "en": "Corrected χ² Plot",
+      "ja": "補正 χ² プロット"
+    },
+    {
+      "cn": "Fisher 图",
+      "en": "Fisher Plot",
+      "ja": "Fisher プロット"
+    },
+    {
+      "cn": "Wilcoxon 秩和检验图",
+      "en": "Wilcoxon Rank-sum Plot",
+      "ja": "Wilcoxon 順位和プロット"
+    },
+    {
+      "cn": "分层卡方图",
+      "en": "Stratified χ² Plot",
+      "ja": "層別 χ² プロット"
+    },
+    {
+      "cn": "单向有序卡方图",
+      "en": "One-way Ordered χ² Plot",
+      "ja": "一方向順序 χ² プロット"
+    },
+    {
+      "cn": "双向有序卡方图",
+      "en": "Two-way Ordered χ² Plot",
+      "ja": "双方向順序 χ² プロット"
+    },
+    {
+      "cn": "定性资料分析模块",
+      "en": "Categorical Analysis Module",
+      "ja": "質的データ分析モジュール"
+    },
+    {
+      "cn": "对分类变量之间的关联进行卡方、Fisher、秩和、有序等多种统计检验",
+      "en": "Test associations between categorical variables with χ², Fisher, rank-sum and ordered methods",
+      "ja": "分類変数間の関連をχ²、Fisher、順位和、順序など多様な検定で解析"
+    },
+    {
+      "cn": "在左侧「参数设置」选择内置数据集或上传数据文件，点击对应「加载」按钮完成导入。",
+      "en": "In the left Settings panel, choose a built-in dataset or upload a file, then click the matching Load button.",
+      "ja": "左側「パラメータ設定」で組込データセットを選択またはファイルをアップロードし、対応する読込ボタンをクリック。"
+    },
+    {
+      "cn": "选择因变量（结局变量）与自变量（分组变量）；若做分层分析，再选择分层变量，否则保持为「None」。",
+      "en": "Pick the dependent (outcome) and independent (grouping) variables; for stratified analysis pick a stratum, otherwise leave it as None.",
+      "ja": "従属変数（アウトカム）と独立変数（群分け）を選択。層別解析を行う場合は層別変数を選び、不要なら None のまま。"
+    },
+    {
+      "cn": "（可选）设置有序因子",
+      "en": "(Optional) Set ordered factors",
+      "ja": "（任意）順序因子の設定"
+    },
+    {
+      "cn": "若分析涉及有序分类（单向 / 双向有序卡方），在「有序变量设置」中选择变量、输入水平顺序（英文逗号分隔），点击「应用有序设置」。",
+      "en": "If analysis involves ordered categories (one/two-way ordered χ²), pick the variable in the Ordered Factor Setup, enter the level order (comma-separated), then click Apply Ordered.",
+      "ja": "順序カテゴリ（一方向／双方向順序 χ²）を扱う場合、「順序因子の設定」で変数を選び水準順序（カンマ区切り）を入力後「順序を適用」をクリック。"
+    },
+    {
+      "cn": "点击「执行检验」按钮，系统将并行计算多种检验方法，结果分别显示在右侧对应的标签页中。",
+      "en": "Click Run Tests to compute multiple tests in parallel; results appear in the corresponding tabs on the right.",
+      "ja": "「検定を実行」をクリックすると複数の検定が並列実行され、右側の各タブに結果が表示されます。"
+    },
+    {
+      "cn": "查看可视化",
+      "en": "View visualizations",
+      "ja": "可視化を確認"
+    },
+    {
+      "cn": "每个检验 tab 内除了统计量与 p 值外，都附带相应的分组柱状图 / 热力图 / 箱线图，支持 plotly 悬停交互。",
+      "en": "Each test tab also contains a grouped bar chart / heatmap / boxplot with interactive plotly tooltips.",
+      "ja": "各検定タブには統計量と p 値に加え、群別棒グラフ／ヒートマップ／箱ひげ図が表示され、plotlyのホバー操作に対応。"
+    },
+    {
+      "cn": "自定义与下载",
+      "en": "Customize & Download",
+      "ja": "カスタマイズとダウンロード"
+    },
+    {
+      "cn": "在「图像自定义与下载」调整颜色、透明度、主题及热力图配色，可导出 ",
+      "en": "Adjust color, transparency, theme and heatmap palette in the customization panel; export ",
+      "ja": "「グラフ設定・ダウンロード」で色・透明度・テーマ・ヒートマップ配色を調整し、 "
+    },
+    {
+      "cn": " 结果表，或选定单图后以 ",
+      "en": " result tables, or pick a single plot and download as ",
+      "ja": " 結果表をエクスポート、または1つのグラフを選んで "
+    },
+    {
+      "cn": " 格式下载。",
+      "en": ".",
+      "ja": " 形式でダウンロード。"
+    },
+    {
+      "cn": "自动适配提示：",
+      "en": "Auto-fitting tip: ",
+      "ja": "自動適応のヒント："
+    },
+    {
+      "cn": " 当 2×2 列联表期望频数 < 5 的单元格比例过高时，系统会自动将 Pearson 卡方替换为 Fisher 确切概率法，并在结果中标注。",
+      "en": " When too many cells of a 2×2 table have expected counts < 5, the system automatically switches Pearson χ² to Fisher's exact test and flags it in the results.",
+      "ja": " 2×2 表で期待度数 < 5 のセル比率が高すぎる場合、Pearson χ² は自動的に Fisher 正確検定に切替えられ、結果に明示されます。"
+    },
+    {
+      "cn": "Pearson卡方检验",
+      "en": "Pearson χ²",
+      "ja": "Pearson χ²"
+    },
+    {
+      "cn": "校正卡方检验",
+      "en": "Corrected χ²",
+      "ja": "補正 χ²"
+    },
+    {
+      "cn": "Fisher确切概率法",
+      "en": "Fisher's Exact",
+      "ja": "Fisher 正確検定"
+    },
+    {
+      "cn": "非参数秩和检验",
+      "en": "Wilcoxon Rank-sum",
+      "ja": "Wilcoxon 順位和"
+    },
+    {
+      "cn": "分层卡方检验",
+      "en": "Stratified χ²",
+      "ja": "層別 χ²"
+    },
+    {
+      "cn": "单向有序卡方",
+      "en": "One-way Ordered χ²",
+      "ja": "一方向順序 χ²"
+    },
+    {
+      "cn": "双向有序卡方",
+      "en": "Two-way Ordered χ²",
+      "ja": "双方向順序 χ²"
+    },
+    {
+      "cn": "统计检验结果",
+      "en": "Test Results",
+      "ja": "検定結果"
+    },
+    {
+      "cn": "统计分析结果",
+      "en": "Analysis Results",
+      "ja": "解析結果"
+    },
+    {
+      "cn": "数据来源",
+      "en": "Data Mode",
+      "ja": "データモード"
+    },
+    {
+      "cn": "内置示例数据集",
+      "en": "Built-in Example",
+      "ja": "組込サンプル"
+    },
+    {
+      "cn": "下载当前示例数据",
+      "en": "Download Current Example",
+      "ja": "サンプルをダウンロード"
+    },
+    {
+      "cn": "独立两组示例（适合 独立样本 t / Mann-Whitney U）",
+      "en": "Two independent groups (for indep. t / Mann-Whitney U)",
+      "ja": "2群独立サンプル（独立 t / Mann-Whitney U 用）"
+    },
+    {
+      "cn": "配对前后示例（适合 配对 t / Wilcoxon 符号秩）",
+      "en": "Paired before/after (for paired t / Wilcoxon SR)",
+      "ja": "対応前後サンプル（対応 t / Wilcoxon 符号順位 用）"
+    },
+    {
+      "cn": "三组比较示例（适合 ANOVA / Kruskal-Wallis）",
+      "en": "Three-group comparison (for ANOVA / Kruskal-Wallis)",
+      "ja": "3群比較サンプル（ANOVA / Kruskal-Wallis 用）"
+    },
+    {
+      "cn": "分析类型",
+      "en": "Analysis Type",
+      "ja": "解析の種類"
+    },
+    {
+      "cn": "独立样本 t 检验（两组-参数）",
+      "en": "Independent t-test (two groups, parametric)",
+      "ja": "独立 t 検定（2群・パラメトリック）"
+    },
+    {
+      "cn": "配对样本 t 检验（配对-参数）",
+      "en": "Paired t-test (paired, parametric)",
+      "ja": "対応 t 検定（対応・パラメトリック）"
+    },
+    {
+      "cn": "Mann-Whitney U 检验（两组-非参数）",
+      "en": "Mann-Whitney U (two groups, non-parametric)",
+      "ja": "Mann-Whitney U（2群・ノンパラ）"
+    },
+    {
+      "cn": "Wilcoxon 符号秩检验（配对-非参数）",
+      "en": "Wilcoxon signed-rank (paired, non-parametric)",
+      "ja": "Wilcoxon 符号順位（対応・ノンパラ）"
+    },
+    {
+      "cn": "单因素 ANOVA（多组-参数）",
+      "en": "One-way ANOVA (multi-group, parametric)",
+      "ja": "一元配置 ANOVA（多群・パラメトリック）"
+    },
+    {
+      "cn": "Kruskal-Wallis 检验（多组-非参数）",
+      "en": "Kruskal-Wallis (multi-group, non-parametric)",
+      "ja": "Kruskal-Wallis（多群・ノンパラ）"
+    },
+    {
+      "cn": "独立样本 t 检验：比较两个独立组的均值差异。",
+      "en": "Independent t-test: compare means of two independent groups.",
+      "ja": "独立 t 検定：2つの独立群の平均値の差を比較。"
+    },
+    {
+      "cn": "前提：正态分布、方差齐性（自动检测并调整）。",
+      "en": "Assumes normality and equal variance (auto-detected and adjusted).",
+      "ja": "前提：正規分布、等分散（自動検出・調整）。"
+    },
+    {
+      "cn": "示例：治疗组 vs 对照组的血压值。",
+      "en": "Example: blood pressure in treatment vs control.",
+      "ja": "例：治療群 vs 対照群の血圧値。"
+    },
+    {
+      "cn": "配对样本 t 检验：比较同一组受试者前后测量值的差异。",
+      "en": "Paired t-test: compare before/after measurements on the same subjects.",
+      "ja": "対応 t 検定：同一被験者の前後測定値の差を比較。"
+    },
+    {
+      "cn": "前提：差值服从正态分布。",
+      "en": "Assumes the differences are normally distributed.",
+      "ja": "前提：差分が正規分布に従う。"
+    },
+    {
+      "cn": "示例：干预前后的体重变化。",
+      "en": "Example: weight change before/after intervention.",
+      "ja": "例：介入前後の体重変化。"
+    },
+    {
+      "cn": "Mann-Whitney U 检验（Wilcoxon 秩和检验）：",
+      "en": "Mann-Whitney U (Wilcoxon rank-sum):",
+      "ja": "Mann-Whitney U（Wilcoxon 順位和）："
+    },
+    {
+      "cn": "两组独立样本的非参数检验，不要求正态分布。",
+      "en": "Non-parametric test for two independent samples; no normality required.",
+      "ja": "2群独立標本のノンパラメトリック検定、正規性不要。"
+    },
+    {
+      "cn": "Wilcoxon 符号秩检验：配对样本的非参数替代方案。",
+      "en": "Wilcoxon signed-rank: non-parametric alternative for paired samples.",
+      "ja": "Wilcoxon 符号順位：対応標本のノンパラメトリック代替。"
+    },
+    {
+      "cn": "不要求差值服从正态分布。",
+      "en": "Differences need not be normally distributed.",
+      "ja": "差分の正規性は不要。"
+    },
+    {
+      "cn": "单因素方差分析（ANOVA）：比较三组及以上均值差异。",
+      "en": "One-way ANOVA: compare means across three or more groups.",
+      "ja": "一元配置分散分析（ANOVA）：3群以上の平均値の差を比較。"
+    },
+    {
+      "cn": "显著时进行 Tukey HSD 事后两两比较。",
+      "en": "If significant, performs Tukey HSD post-hoc.",
+      "ja": "有意の場合は Tukey HSD で事後対比較を実施。"
+    },
+    {
+      "cn": "Kruskal-Wallis 检验：多组独立样本非参数检验。",
+      "en": "Kruskal-Wallis: non-parametric test for multiple independent groups.",
+      "ja": "Kruskal-Wallis：多群独立標本のノンパラメトリック検定。"
+    },
+    {
+      "cn": "显著时进行 Dunn 事后两两比较。",
+      "en": "If significant, performs Dunn post-hoc.",
+      "ja": "有意の場合は Dunn で事後対比較を実施。"
+    },
+    {
+      "cn": "数值变量（因变量）",
+      "en": "Numeric variable (dependent)",
+      "ja": "数値変数（従属）"
+    },
+    {
+      "cn": "分组变量",
+      "en": "Grouping variable",
+      "ja": "群分け変数"
+    },
+    {
+      "cn": "测量值 1（如：前测 / 方法1）",
+      "en": "Measurement 1 (e.g. pre / method 1)",
+      "ja": "測定値 1（例：前測定 / 方法1）"
+    },
+    {
+      "cn": "测量值 2（如：后测 / 方法2）",
+      "en": "Measurement 2 (e.g. post / method 2)",
+      "ja": "測定値 2（例：後測定 / 方法2）"
+    },
+    {
+      "cn": "显著性水平 alpha",
+      "en": "Significance level α",
+      "ja": "有意水準 α"
+    },
+    {
+      "cn": "显示方差齐性检验（Levene）",
+      "en": "Show variance test (Levene)",
+      "ja": "等分散検定（Levene）を表示"
+    },
+    {
+      "cn": "计算效应量",
+      "en": "Compute effect size",
+      "ja": "効果量を計算"
+    },
+    {
+      "cn": "t 检验: Cohen's d; ANOVA: eta-squared; 非参数: r",
+      "en": "t-test: Cohen's d; ANOVA: η²; non-parametric: r",
+      "ja": "t 検定：Cohen's d; ANOVA：η²; ノンパラ：r"
+    },
+    {
+      "cn": "开始分析",
+      "en": "Run Analysis",
+      "ja": "解析開始"
+    },
+    {
+      "cn": "结果输出",
+      "en": "Output",
+      "ja": "出力結果"
+    },
+    {
+      "cn": "数据概览",
+      "en": "Data Overview",
+      "ja": "データ概要"
+    },
+    {
+      "cn": "正态性检验",
+      "en": "Normality Test",
+      "ja": "正規性検定"
+    },
+    {
+      "cn": "方差齐性检验",
+      "en": "Variance Test",
+      "ja": "等分散検定"
+    },
+    {
+      "cn": "主检验结果",
+      "en": "Main Test",
+      "ja": "主検定結果"
+    },
+    {
+      "cn": "事后比较",
+      "en": "Post-hoc",
+      "ja": "事後比較"
+    },
+    {
+      "cn": "结果解读",
+      "en": "Interpretation",
+      "ja": "結果解釈"
+    },
+    {
+      "cn": "图形输出",
+      "en": "Plots",
+      "ja": "グラフ出力"
+    },
+    {
+      "cn": "Shapiro-Wilk 检验：p < alpha 拒绝正态假设",
+      "en": "Shapiro-Wilk: reject normality if p < α",
+      "ja": "Shapiro-Wilk：p < α で正規性を棄却"
+    },
+    {
+      "cn": "Levene 检验：p < alpha 拒绝方差齐性假设",
+      "en": "Levene: reject equal variance if p < α",
+      "ja": "Levene：p < α で等分散を棄却"
+    },
+    {
+      "cn": "完整统计量、p 值、置信区间、效应量",
+      "en": "Full statistics, p-values, CIs and effect sizes",
+      "ja": "統計量、p 値、信頼区間、効果量を完全表示"
+    },
+    {
+      "cn": "仅在 ANOVA / Kruskal-Wallis 显著时使用",
+      "en": "Used only when ANOVA / Kruskal-Wallis is significant",
+      "ja": "ANOVA / Kruskal-Wallis が有意な場合のみ使用"
+    },
+    {
+      "cn": "下载结果表（CSV）",
+      "en": "Download CSV",
+      "ja": "結果表をDL（CSV）"
+    },
+    {
+      "cn": "下载图形（PNG）",
+      "en": "Download PNG",
+      "ja": "グラフをDL（PNG）"
+    },
+    {
+      "cn": "下载图形（PDF）",
+      "en": "Download PDF",
+      "ja": "グラフをDL（PDF）"
+    },
+    {
+      "cn": "定量资料分析模块",
+      "en": "Quantitative Analysis Module",
+      "ja": "量的データ分析モジュール"
+    },
+    {
+      "cn": "比较连续型变量在不同组别间的均值或分布差异",
+      "en": "Compare means or distributions of continuous variables across groups",
+      "ja": "連続変数の群間の平均値または分布差を比較"
+    },
+    {
+      "cn": "可使用内置示例数据（独立两组 / 配对前后 / 三组比较）或上传 CSV / TSV / TXT 文件。",
+      "en": "Use built-in examples (two independent / paired before-after / three-group) or upload a CSV / TSV / TXT file.",
+      "ja": "組込サンプル（2群独立／対応前後／3群比較）の利用、または CSV / TSV / TXT ファイルをアップロード。"
+    },
+    {
+      "cn": "选择分析类型",
+      "en": "Choose analysis type",
+      "ja": "解析の種類を選択"
+    },
+    {
+      "cn": "根据研究设计选择合适的检验：",
+      "en": "Choose the test according to your study design:",
+      "ja": "研究デザインに応じて検定を選択："
+    },
+    {
+      "cn": "独立样本 t 检验（两组独立、参数）",
+      "en": "Independent t-test (two groups, parametric)",
+      "ja": "独立 t 検定（2群独立・パラメトリック）"
+    },
+    {
+      "cn": "配对样本 t 检验（配对设计、参数）",
+      "en": "Paired t-test (paired design, parametric)",
+      "ja": "対応 t 検定（対応デザイン・パラメトリック）"
+    },
+    {
+      "cn": "Mann-Whitney U 检验（两组独立、非参数）",
+      "en": "Mann-Whitney U (two groups, non-parametric)",
+      "ja": "Mann-Whitney U（2群独立・ノンパラ）"
+    },
+    {
+      "cn": "Wilcoxon 符号秩检验（配对、非参数）",
+      "en": "Wilcoxon signed-rank (paired, non-parametric)",
+      "ja": "Wilcoxon 符号順位（対応・ノンパラ）"
+    },
+    {
+      "cn": "单因素 ANOVA（多组、参数）",
+      "en": "One-way ANOVA (multi-group, parametric)",
+      "ja": "一元配置 ANOVA（多群・パラメトリック）"
+    },
+    {
+      "cn": "Kruskal-Wallis 检验（多组、非参数）",
+      "en": "Kruskal-Wallis (multi-group, non-parametric)",
+      "ja": "Kruskal-Wallis（多群・ノンパラ）"
+    },
+    {
+      "cn": "指定变量",
+      "en": "Specify variables",
+      "ja": "変数を指定"
+    },
+    {
+      "cn": "按界面提示选择连续结局变量、分组变量（如适用）及配对标识变量（如适用）。",
+      "en": "Following the prompts, pick the continuous outcome, grouping variable (if any) and pairing identifier (if any).",
+      "ja": "画面の指示に従い、連続アウトカム、群分け変数（必要時）、対応識別子（必要時）を選択。"
+    },
+    {
+      "cn": "调整显著性水平 ",
+      "en": "Adjust the significance level ",
+      "ja": "有意水準 "
+    },
+    {
+      "cn": "，选择是否进行方差齐性检验（Levene）及计算效应量（Cohen's d / η² / r）。",
+      "en": " and choose whether to run Levene's test and compute effect sizes (Cohen's d / η² / r).",
+      "ja": " を調整、Levene 検定の実行および効果量（Cohen's d / η² / r）の計算を選択。"
+    },
+    {
+      "cn": "执行分析",
+      "en": "Run analysis",
+      "ja": "解析実行"
+    },
+    {
+      "cn": "点击「开始分析」，右侧 tab 依次展示：正态性检验、方差齐性、主检验结果、事后两两比较及结果解读。",
+      "en": "Click Run Analysis; right-hand tabs sequentially show normality, variance, main test, post-hoc and interpretation.",
+      "ja": "「解析開始」をクリックすると右側タブに正規性、等分散、主検定、事後比較、結果解釈が順次表示。"
+    },
+    {
+      "cn": "下载结果",
+      "en": "Download results",
+      "ja": "結果をダウンロード"
+    },
+    {
+      "cn": "在「图形输出」tab 下可下载结果表（CSV）以及图形（",
+      "en": "In the Plots tab, download results as CSV or plot as ",
+      "ja": "「グラフ出力」タブで結果表（CSV）またはグラフ（"
+    },
+    {
+      "cn": "）。 ",
+      "en": "). ",
+      "ja": "）をダウンロード。 "
+    },
+    {
+      "cn": " 系统会根据正态性与方差齐性结果给出警告；若严重违反前提，建议改用对应的非参数方法。",
+      "en": " The system warns when normality or equal-variance assumptions fail; if seriously violated, switch to the matching non-parametric method.",
+      "ja": " 正規性・等分散の結果に応じて警告を表示。前提に著しく違反する場合は対応するノンパラメトリック手法を推奨。"
+    },
+    {
+      "cn": "使用内置示例（189例新生儿相关性数据）",
+      "en": "Use built-in example (189 neonatal cases)",
+      "ja": "組込サンプル（新生児 189 例）を使用"
+    },
+    {
+      "cn": "示例数据：189例新生儿/产妇资料，适合多变量相关分析。",
+      "en": "Example: 189 neonatal/maternal records, suitable for multivariable correlation.",
+      "ja": "サンプル：新生児・母体 189 例、多変量相関分析向け。"
+    },
+    {
+      "cn": "下载示例数据",
+      "en": "Download Example Data",
+      "ja": "サンプルをダウンロード"
+    },
+    {
+      "cn": "选择分析变量（仅数值列）",
+      "en": "Select variables (numeric only)",
+      "ja": "解析変数を選択（数値列のみ）"
+    },
+    {
+      "cn": "相关系数方法",
+      "en": "Correlation method",
+      "ja": "相関係数の手法"
+    },
+    {
+      "cn": "Pearson：连续正态数据；Spearman：有序/非正态；Kendall：小样本有序数据",
+      "en": "Pearson: continuous normal; Spearman: ordinal/non-normal; Kendall: small-sample ordinal",
+      "ja": "Pearson：連続正規；Spearman：順序／非正規；Kendall：小標本順序"
+    },
+    {
+      "cn": "缺失值处理",
+      "en": "Missing handling",
+      "ja": "欠損値処理"
+    },
+    {
+      "cn": "成对删除",
+      "en": "Pairwise deletion",
+      "ja": "ペアワイズ削除"
+    },
+    {
+      "cn": "整行删除",
+      "en": "Listwise deletion",
+      "ja": "リストワイズ削除"
+    },
+    {
+      "cn": "计算偏相关",
+      "en": "Compute partial correlation",
+      "ja": "偏相関を計算"
+    },
+    {
+      "cn": "控制变量",
+      "en": "Control variable(s)",
+      "ja": "制御変数"
+    },
+    {
+      "cn": "偏相关：控制第三方变量后两变量间的净相关",
+      "en": "Partial correlation: net association after controlling for confounders",
+      "ja": "偏相関：第三変数を制御した後の純相関"
+    },
+    {
+      "cn": "显著性水平 α",
+      "en": "Significance level α",
+      "ja": "有意水準 α"
+    },
+    {
+      "cn": "热力图样式",
+      "en": "Heatmap style",
+      "ja": "ヒートマップ様式"
+    },
+    {
+      "cn": "圆形",
+      "en": "Circle",
+      "ja": "円形"
+    },
+    {
+      "cn": "方形",
+      "en": "Square",
+      "ja": "四角"
+    },
+    {
+      "cn": "椭圆",
+      "en": "Ellipse",
+      "ja": "楕円"
+    },
+    {
+      "cn": "数字",
+      "en": "Number",
+      "ja": "数値"
+    },
+    {
+      "cn": "色块",
+      "en": "Color block",
+      "ja": "色ブロック"
+    },
+    {
+      "cn": "饼图",
+      "en": "Pie",
+      "ja": "円グラフ"
+    },
+    {
+      "cn": "显示区域",
+      "en": "Display area",
+      "ja": "表示範囲"
+    },
+    {
+      "cn": "完整矩阵",
+      "en": "Full matrix",
+      "ja": "完全行列"
+    },
+    {
+      "cn": "上三角",
+      "en": "Upper triangle",
+      "ja": "上三角"
+    },
+    {
+      "cn": "下三角",
+      "en": "Lower triangle",
+      "ja": "下三角"
+    },
+    {
+      "cn": "热力图中标注不显著（×）",
+      "en": "Mark non-significant in heatmap (×)",
+      "ja": "ヒートマップで非有意を×印"
+    },
+    {
+      "cn": "散点图 X 轴",
+      "en": "Scatter X-axis",
+      "ja": "散布図 X 軸"
+    },
+    {
+      "cn": "散点图 Y 轴",
+      "en": "Scatter Y-axis",
+      "ja": "散布図 Y 軸"
+    },
+    {
+      "cn": "相关性分析模块",
+      "en": "Correlation Analysis Module",
+      "ja": "相関分析モジュール"
+    },
+    {
+      "cn": "探索多个数值变量之间的线性或单调关联强度",
+      "en": "Explore linear or monotonic association strength among multiple numeric variables",
+      "ja": "複数の数値変数間の線形または単調関連の強さを探索"
+    },
+    {
+      "cn": "准备数据",
+      "en": "Prepare data",
+      "ja": "データ準備"
+    },
+    {
+      "cn": "使用内置 189 例新生儿 / 产妇示例数据，或上传 CSV / TSV 文件（每列一个变量，至少包含 2 个数值变量）。",
+      "en": "Use the built-in 189-case neonatal/maternal example, or upload a CSV/TSV file (one variable per column, at least 2 numeric variables).",
+      "ja": "組込の新生児・母体 189 例サンプルを使用するか、CSV/TSV ファイルをアップロード（1 列 1 変数、数値変数 2 つ以上）。"
+    },
+    {
+      "cn": "在「选择变量」中勾选欲进行相关分析的多个数值变量（≥ 2 个）。",
+      "en": "In Select Variables, tick the numeric variables (≥ 2) to correlate.",
+      "ja": "「変数選択」で相関分析する数値変数（2 つ以上）にチェック。"
+    },
+    {
+      "cn": "选择相关方法",
+      "en": "Choose correlation method",
+      "ja": "相関手法を選択"
+    },
+    {
+      "cn": "根据数据特征选择合适方法：",
+      "en": "Pick the method based on data characteristics:",
+      "ja": "データの特性に応じた手法を選択："
+    },
+    {
+      "cn": "Pearson — 连续且近似正态",
+      "en": "Pearson — continuous and approximately normal",
+      "ja": "Pearson — 連続かつほぼ正規"
+    },
+    {
+      "cn": "Spearman — 有序或非正态",
+      "en": "Spearman — ordinal or non-normal",
+      "ja": "Spearman — 順序または非正規"
+    },
+    {
+      "cn": "Kendall — 小样本或有大量并列秩",
+      "en": "Kendall — small samples or many tied ranks",
+      "ja": "Kendall — 小標本またはタイ多数"
+    },
+    {
+      "cn": "（可选）偏相关",
+      "en": "(Optional) Partial correlation",
+      "ja": "（任意）偏相関"
+    },
+    {
+      "cn": "勾选「计算偏相关」并选择控制变量，可得到排除第三方变量影响后的净相关系数。",
+      "en": "Tick Compute partial correlation and pick control variables to get net coefficients with confounders removed.",
+      "ja": "「偏相関を計算」にチェックし制御変数を選ぶと、交絡変数を除いた純相関係数が得られる。"
+    },
+    {
+      "cn": "设置图形",
+      "en": "Configure plot",
+      "ja": "グラフ設定"
+    },
+    {
+      "cn": "调整热力图样式（圆形 / 方形 / 椭圆 / 数字 / 色块 / 饼图）、显示区域（完整 / 上三角 / 下三角），是否标注不显著项（×）。",
+      "en": "Adjust heatmap style (circle/square/ellipse/number/color/pie), display area (full/upper/lower) and whether to mark non-significant items (×).",
+      "ja": "ヒートマップ様式（円／四角／楕円／数値／色／円グラフ）、表示範囲（完全／上三角／下三角）、非有意項の×印を調整。"
+    },
+    {
+      "cn": "右侧 tab 提供：相关系数矩阵、p 值矩阵、含 95%CI 的综合结果表、偏相关结果、定制化热力图与变量对散点图。",
+      "en": "Right-hand tabs show: coefficient matrix, p-value matrix, combined table with 95%CI, partial correlations, customized heatmap and pairwise scatter plots.",
+      "ja": "右側タブで相関係数行列、p 値行列、95%CI を含む統合結果表、偏相関結果、カスタムヒートマップ、ペア散布図を表示。"
+    },
+    {
+      "cn": "综合结果表可下载 CSV；热力图与散点图 tab 内分别提供 PNG / PDF 下载按钮。",
+      "en": "The combined table is downloadable as CSV; heatmap and scatter tabs each provide PNG/PDF download buttons.",
+      "ja": "統合結果表は CSV ダウンロード可能、ヒートマップ・散布図タブには PNG／PDF ダウンロードボタンを提供。"
+    },
+    {
+      "cn": "相关系数矩阵",
+      "en": "Coefficient Matrix",
+      "ja": "相関係数行列"
+    },
+    {
+      "cn": "P 值矩阵",
+      "en": "P-value Matrix",
+      "ja": "p 値行列"
+    },
+    {
+      "cn": "综合结果表",
+      "en": "Combined Table",
+      "ja": "統合結果表"
+    },
+    {
+      "cn": "偏相关结果",
+      "en": "Partial Correlations",
+      "ja": "偏相関結果"
+    },
+    {
+      "cn": "热力图",
+      "en": "Heatmap",
+      "ja": "ヒートマップ"
+    },
+    {
+      "cn": "散点图",
+      "en": "Scatter Plot",
+      "ja": "散布図"
+    },
+    {
+      "cn": "单元格 = 相关系数 r",
+      "en": "Cell = correlation coefficient r",
+      "ja": "セル＝相関係数 r"
+    },
+    {
+      "cn": "单元格 = p 值；红色 = 显著",
+      "en": "Cell = p-value; red = significant",
+      "ja": "セル＝ p 値；赤＝有意"
+    },
+    {
+      "cn": "每对变量一行：r、p、95%CI、效应量等级",
+      "en": "One row per pair: r, p, 95%CI, effect-size level",
+      "ja": "ペアごとに 1 行：r、p、95%CI、効果量レベル"
+    },
+    {
+      "cn": "下载结果（CSV）",
+      "en": "Download Results (CSV)",
+      "ja": "結果をDL（CSV）"
+    },
+    {
+      "cn": "控制变量后的偏相关系数与 p 值",
+      "en": "Partial coefficients and p-values after controlling",
+      "ja": "制御後の偏相関係数と p 値"
+    },
+    {
+      "cn": "下载热力图（PNG）",
+      "en": "Download Heatmap (PNG)",
+      "ja": "ヒートマップDL（PNG）"
+    },
+    {
+      "cn": "下载热力图（PDF）",
+      "en": "Download Heatmap (PDF)",
+      "ja": "ヒートマップDL（PDF）"
+    },
+    {
+      "cn": "下载散点图（PNG）",
+      "en": "Download Scatter (PNG)",
+      "ja": "散布図DL（PNG）"
+    },
+    {
+      "cn": "下载散点图（PDF）",
+      "en": "Download Scatter (PDF)",
+      "ja": "散布図DL（PDF）"
+    },
+    {
+      "cn": "Cronbach's α（量表内部一致性）",
+      "en": "Cronbach's α (scale internal consistency)",
+      "ja": "Cronbach's α（尺度の内的一貫性）"
+    },
+    {
+      "cn": "Cohen's Kappa（两评定者-分类）",
+      "en": "Cohen's Kappa (two-rater categorical)",
+      "ja": "Cohen's Kappa（2 評価者・分類）"
+    },
+    {
+      "cn": "加权 Kappa（两评定者-有序分类）",
+      "en": "Weighted Kappa (two-rater ordinal)",
+      "ja": "重み付き Kappa（2 評価者・順序）"
+    },
+    {
+      "cn": "Fleiss' Kappa（多评定者-分类）",
+      "en": "Fleiss' Kappa (multi-rater categorical)",
+      "ja": "Fleiss' Kappa（複数評価者・分類）"
+    },
+    {
+      "cn": "ICC（组内相关系数-连续）",
+      "en": "ICC (intraclass correlation, continuous)",
+      "ja": "ICC（級内相関・連続）"
+    },
+    {
+      "cn": "Bland-Altman（方法比较-连续）",
+      "en": "Bland-Altman (method comparison, continuous)",
+      "ja": "Bland-Altman（手法比較・連続）"
+    },
+    {
+      "cn": "Cronbach's α：评价量表/问卷各条目的内部一致性。",
+      "en": "Cronbach's α: evaluates internal consistency of scale/questionnaire items.",
+      "ja": "Cronbach's α：尺度／問診票の各項目の内的一貫性を評価。"
+    },
+    {
+      "cn": "数据格式：每列 = 一个条目（item），每行 = 一个被试。",
+      "en": "Data: one column per item, one row per subject.",
+      "ja": "データ形式：1 列＝1 項目、1 行＝1 被験者。"
+    },
+    {
+      "cn": "Cohen's Kappa：两位评定者对同一组样本的分类一致性。",
+      "en": "Cohen's Kappa: categorical agreement between two raters on the same samples.",
+      "ja": "Cohen's Kappa：同一サンプルに対する 2 名の評価者の分類一致性。"
+    },
+    {
+      "cn": "数据格式：恰好两列（评定者1、评定者2），每行 = 一个样本。",
+      "en": "Data: exactly two columns (rater 1, rater 2), one row per sample.",
+      "ja": "データ形式：ちょうど 2 列（評価者 1、評価者 2）、1 行＝1 サンプル。"
+    },
+    {
+      "cn": "加权 Kappa：两位评定者对有序分类的一致性。",
+      "en": "Weighted Kappa: ordinal agreement between two raters.",
+      "ja": "重み付き Kappa：2 名の評価者の順序分類一致性。"
+    },
+    {
+      "cn": "Fleiss' Kappa：多位评定者对同一组样本的分类一致性。",
+      "en": "Fleiss' Kappa: categorical agreement among multiple raters.",
+      "ja": "Fleiss' Kappa：複数評価者による分類一致性。"
+    },
+    {
+      "cn": "ICC（组内相关系数）：评估多位评定者对连续测量值的一致性。",
+      "en": "ICC: agreement of continuous measurements among multiple raters.",
+      "ja": "ICC：複数評価者の連続測定値の一致性を評価。"
+    },
+    {
+      "cn": "Bland-Altman 分析：比较两种测量方法的一致性（连续值）。",
+      "en": "Bland-Altman: agreement between two continuous measurement methods.",
+      "ja": "Bland-Altman：2 つの連続測定手法の一致性を比較。"
+    },
+    {
+      "cn": "ICC 模型",
+      "en": "ICC model",
+      "ja": "ICC モデル"
+    },
+    {
+      "cn": "ICC 类型",
+      "en": "ICC type",
+      "ja": "ICC タイプ"
+    },
+    {
+      "cn": "单位",
+      "en": "Unit",
+      "ja": "単位"
+    },
+    {
+      "cn": "oneway = 评定者随机，twoway = 评定者固定；",
+      "en": "oneway = random raters, twoway = fixed raters; ",
+      "ja": "oneway = 評価者がランダム、twoway = 評価者が固定； "
+    },
+    {
+      "cn": "consistency = 不考虑系统误差，agreement = 考虑系统误差；",
+      "en": "consistency = ignore systematic error, agreement = account for it; ",
+      "ja": "consistency = 系統誤差を無視、agreement = 系統誤差を考慮； "
+    },
+    {
+      "cn": "single = 单个评定者可靠性，average = 多评定者平均可靠性。",
+      "en": "single = single-rater reliability, average = mean reliability across raters.",
+      "ja": "single = 単一評価者の信頼性、average = 複数評価者の平均信頼性。"
+    },
+    {
+      "cn": "加权方式",
+      "en": "Weighting",
+      "ja": "重み付け方式"
+    },
+    {
+      "cn": "linear（线性）",
+      "en": "linear",
+      "ja": "linear（線形）"
+    },
+    {
+      "cn": "quadratic（平方）",
+      "en": "quadratic",
+      "ja": "quadratic（2 乗）"
+    },
+    {
+      "cn": "一致性检验模块",
+      "en": "Agreement / Reliability Module",
+      "ja": "一致性検定モジュール"
+    },
+    {
+      "cn": "评价量表、评定者或测量方法之间的一致性与可重复性",
+      "en": "Evaluate consistency and reproducibility between scales, raters, or methods",
+      "ja": "尺度・評価者・測定手法間の一致性と再現性を評価"
+    },
+    {
+      "cn": "使用内置示例或上传 CSV / TSV 文件。数据格式需匹配所选分析类型，详见步骤 2。",
+      "en": "Use built-in examples or upload a CSV/TSV file. Data format must match the chosen analysis type — see step 2.",
+      "ja": "組込サンプル使用または CSV/TSV ファイルをアップロード。データ形式は選択した解析タイプに合わせる（ステップ 2 参照）。"
+    },
+    {
+      "cn": "本模块支持的一致性方法：",
+      "en": "Agreement methods supported:",
+      "ja": "本モジュールの一致性手法："
+    },
+    {
+      "cn": "量表内部一致性（每列一条目）",
+      "en": "Scale internal consistency (one item per column)",
+      "ja": "尺度の内的一貫性（1 列 1 項目）"
+    },
+    {
+      "cn": "两评定者分类一致性",
+      "en": "Two-rater categorical agreement",
+      "ja": "2 評価者の分類一致性"
+    },
+    {
+      "cn": "两评定者有序分类（可选线性 / 平方权重）",
+      "en": "Two-rater ordinal (linear/quadratic weights)",
+      "ja": "2 評価者の順序分類（線形／2 乗重み）"
+    },
+    {
+      "cn": "多评定者分类一致性",
+      "en": "Multi-rater categorical agreement",
+      "ja": "複数評価者の分類一致性"
+    },
+    {
+      "cn": "组内相关系数（连续型测量）",
+      "en": "Intraclass correlation (continuous)",
+      "ja": "級内相関係数（連続測定）"
+    },
+    {
+      "cn": "两种测量方法的一致性分析",
+      "en": "Agreement analysis of two methods",
+      "ja": "2 つの手法の一致性分析"
+    },
+    {
+      "cn": "在「选择变量」中勾选参与分析的列。",
+      "en": "Tick the columns to include in Select Variables.",
+      "ja": "「変数選択」で解析対象の列にチェック。"
+    },
+    {
+      "cn": "调整显著性水平 α；按需设置 Kappa 加权方式（linear / quadratic）或 ICC 模型参数（oneway / twoway，consistency / agreement，single / average）。",
+      "en": "Adjust α; if needed, set Kappa weighting (linear/quadratic) or ICC parameters (oneway/twoway, consistency/agreement, single/average).",
+      "ja": "α を調整、必要に応じて Kappa の重み付け（linear/quadratic）または ICC のパラメータ（oneway/twoway、consistency/agreement、single/average）を設定。"
+    },
+    {
+      "cn": "点击「开始分析」，右侧依次展示统计量、置信区间、解读建议及 Bland-Altman 或散点可视化。",
+      "en": "Click Run Analysis; the right pane shows statistics, CIs, interpretation tips and Bland-Altman or scatter plots.",
+      "ja": "「解析開始」をクリックすると、右側に統計量、信頼区間、解釈、Bland-Altman または散布図を順次表示。"
+    },
+    {
+      "cn": "在「分析结果」tab 下载 CSV，在「图形输出」tab 下载 ",
+      "en": "Download CSV in the Results tab; download ",
+      "ja": "「解析結果」タブで CSV をダウンロード、「グラフ出力」タブで "
+    },
+    {
+      "cn": "。",
+      "en": ".",
+      "ja": "。"
+    },
+    {
+      "cn": "分析结果",
+      "en": "Analysis Results",
+      "ja": "解析結果"
+    },
+    {
+      "cn": "结果解读参考见“结果解读”标签页",
+      "en": "See the Interpretation tab for guidance",
+      "ja": "解釈は「結果解釈」タブを参照"
+    },
+    {
+      "cn": "下载分析结果（CSV）",
+      "en": "Download Results (CSV)",
+      "ja": "結果をDL（CSV）"
+    },
+    {
+      "cn": "交叉表 / 频率表",
+      "en": "Crosstab / Frequency",
+      "ja": "クロス表／度数表"
+    },
+    {
+      "cn": "仅适用于分类变量的 Kappa 分析",
+      "en": "Used only with categorical Kappa analyses",
+      "ja": "分類変数の Kappa 解析にのみ適用"
+    },
+    {
+      "cn": "变量1（评定者/方法 1）",
+      "en": "Variable 1 (Rater/Method 1)",
+      "ja": "変数 1（評価者／手法 1）"
+    },
+    {
+      "cn": "变量2（评定者/方法 2）",
+      "en": "Variable 2 (Rater/Method 2)",
+      "ja": "変数 2（評価者／手法 2）"
+    },
+    {
+      "cn": "选择变量（条目/评定者列）",
+      "en": "Select variables (item / rater columns)",
+      "ja": "変数を選択（項目／評価者列）"
+    },
+    {
+      "cn": "使用内置示例",
+      "en": "Use built-in example",
+      "ja": "組込サンプルを使用"
+    },
+    {
+      "cn": "示例数据仅用于演示：",
+      "en": "Example data for demonstration only:",
+      "ja": "サンプルデータはデモ用："
+    },
+    {
+      "cn": "其他 -> mtcars",
+      "en": "Others -> mtcars",
+      "ja": "その他 -> mtcars"
+    },
+    {
+      "cn": "并行工作线程 n_workers",
+      "en": "Parallel workers (n_workers)",
+      "ja": "並列ワーカー数 (n_workers)"
+    },
+    {
+      "cn": "开始建模",
+      "en": "Run Model",
+      "ja": "モデル実行"
+    },
+    {
+      "cn": "生存数据与回归分析模块",
+      "en": "Survival & Regression Module",
+      "ja": "生存・回帰分析モジュール"
+    },
+    {
+      "cn": "支持线性、广义线性、Cox、条件 Logistic 等多种回归与生存模型",
+      "en": "Supports linear, generalized linear, Cox, conditional logistic and other regression / survival models",
+      "ja": "線形、一般化線形、Cox、条件付きロジスティックなど多様な回帰・生存モデルに対応"
+    },
+    {
+      "cn": "勾选「使用内置示例」以载入默认演示数据（不同方法对应不同数据集），或上传自己的 CSV / TSV / TXT 文件。",
+      "en": "Tick Use built-in example to load default demo data (varies by method), or upload your own CSV/TSV/TXT file.",
+      "ja": "「組込サンプルを使用」で既定のデモデータ（手法ごとに異なる）を読込、または独自の CSV/TSV/TXT をアップロード。"
+    },
+    {
+      "cn": "选择建模方法",
+      "en": "Choose modeling method",
+      "ja": "モデリング手法を選択"
+    },
+    {
+      "cn": "支持的模型类型：",
+      "en": "Supported model types:",
+      "ja": "対応モデルタイプ："
+    },
+    {
+      "cn": "线性回归（lm）与 ANOVA（aov）",
+      "en": "Linear regression (lm) and ANOVA (aov)",
+      "ja": "線形回帰（lm）と ANOVA（aov）"
+    },
+    {
+      "cn": "广义线性模型：Logistic / Poisson / Gamma / Inverse Gaussian",
+      "en": "GLMs: Logistic / Poisson / Gamma / Inverse Gaussian",
+      "ja": "GLM：Logistic / Poisson / Gamma / Inverse Gaussian"
+    },
+    {
+      "cn": "Cox 比例风险回归（coxph）",
+      "en": "Cox proportional hazards (coxph)",
+      "ja": "Cox 比例ハザード（coxph）"
+    },
+    {
+      "cn": "参数生存模型（survreg）",
+      "en": "Parametric survival (survreg)",
+      "ja": "パラメトリック生存（survreg）"
+    },
+    {
+      "cn": "条件 Logistic 回归（clogit）",
+      "en": "Conditional logistic (clogit)",
+      "ja": "条件付きロジスティック（clogit）"
+    },
+    {
+      "cn": "非线性最小二乘（nls）",
+      "en": "Nonlinear least squares (nls)",
+      "ja": "非線形最小二乗（nls）"
+    },
+    {
+      "cn": "按界面提示选择结局变量（生存分析需指定时间与事件状态）、自变量、分组 / 分层变量、样条变量等。",
+      "en": "Following the prompts, pick the outcome (time + status for survival), covariates, group/strata, spline variable, etc.",
+      "ja": "画面の指示に従い、アウトカム（生存解析は時間＋事象状態）、共変量、群／層別、スプライン変数などを選択。"
+    },
+    {
+      "cn": "设置线程与运行",
+      "en": "Set workers and run",
+      "ja": "ワーカー設定と実行"
+    },
+    {
+      "cn": "设置并行工作线程数（",
+      "en": "Set the number of parallel workers (",
+      "ja": "並列ワーカー数（"
+    },
+    {
+      "cn": "），然后点击「开始建模」。",
+      "en": "), then click Run Model.",
+      "ja": "）を設定後、「モデル実行」をクリック。"
+    },
+    {
+      "cn": "右侧 tab 依次提供：数据概览、Tidy 结果表、发表型 / 环形森林图、拟合线（visreg）、残差诊断、风险网络、列线图。Cox 回归额外提供生存曲线与比例风险假设诊断。",
+      "en": "Right-hand tabs sequentially provide: data overview, tidy results, publication/circular forest plots, fit line (visreg), residual diagnostics, risk network, nomogram. Cox regression also includes survival curves and PH-assumption diagnostics.",
+      "ja": "右側タブで順次表示：データ概要、Tidy 結果表、論文型／環状フォレスト、フィット線（visreg）、残差診断、リスクネットワーク、ノモグラム。Cox 回帰では生存曲線と比例ハザード診断も追加。"
+    },
+    {
+      "cn": "下载图表",
+      "en": "Download Plots",
+      "ja": "グラフをダウンロード"
+    },
+    {
+      "cn": "进入「下载图表」tab，先选定要下载的图形，再点击相应按钮导出 ",
+      "en": "In the Download Plots tab, pick a plot first, then click the matching button to export ",
+      "ja": "「グラフをダウンロード」タブでグラフを選び、対応するボタンをクリックして "
+    },
+    {
+      "cn": "；Tidy 结果表可下载 CSV 格式。",
+      "en": "; the tidy table is downloadable as CSV.",
+      "ja": "； Tidy 結果表は CSV でダウンロード可能。"
+    },
+    {
+      "cn": " 「生存曲线（Cox）」与「Cox 诊断」两个 tab 仅在方法选择为 ",
+      "en": " The Survival Curve (Cox) and Cox Diagnostics tabs render only when the method is ",
+      "ja": " 「生存曲線（Cox）」と「Cox 診断」タブは手法が "
+    },
+    {
+      "cn": " 时渲染图形，其他方法下会显示空白。",
+      "en": " ; otherwise they appear blank.",
+      "ja": " のときのみ描画、それ以外では空白表示。"
+    },
+    {
+      "cn": "Tidy 结果表",
+      "en": "Tidy Results",
+      "ja": "Tidy 結果表"
+    },
+    {
+      "cn": "发表型森林图",
+      "en": "Publication Forest",
+      "ja": "論文型フォレスト"
+    },
+    {
+      "cn": "环形森林图",
+      "en": "Circular Forest",
+      "ja": "環状フォレスト"
+    },
+    {
+      "cn": "拟合线（visreg）",
+      "en": "Fit Line (visreg)",
+      "ja": "フィット線（visreg）"
+    },
+    {
+      "cn": "残差诊断",
+      "en": "Residual Diagnostics",
+      "ja": "残差診断"
+    },
+    {
+      "cn": "风险网络",
+      "en": "Risk Network",
+      "ja": "リスクネットワーク"
+    },
+    {
+      "cn": "列线图（Nomogram）",
+      "en": "Nomogram",
+      "ja": "ノモグラム"
+    },
+    {
+      "cn": "生存曲线（Cox）",
+      "en": "Survival Curve (Cox)",
+      "ja": "生存曲線（Cox）"
+    },
+    {
+      "cn": "Cox 诊断",
+      "en": "Cox Diagnostics",
+      "ja": "Cox 診断"
+    },
+    {
+      "cn": "选择要下载的图表",
+      "en": "Choose a plot to download",
+      "ja": "ダウンロードするグラフを選択"
+    },
+    {
+      "cn": "选择图表",
+      "en": "Choose plot",
+      "ja": "グラフを選択"
+    },
+    {
+      "cn": "拟合线",
+      "en": "Fit Line",
+      "ja": "フィット線"
+    },
+    {
+      "cn": "列线图",
+      "en": "Nomogram",
+      "ja": "ノモグラム"
+    },
+    {
+      "cn": "生存曲线",
+      "en": "Survival Curve",
+      "ja": "生存曲線"
+    },
+    {
+      "cn": "Cox诊断",
+      "en": "Cox Diagnostics",
+      "ja": "Cox 診断"
+    },
+    {
+      "cn": "下载 Tidy 结果（CSV）",
+      "en": "Download Tidy Results (CSV)",
+      "ja": "Tidy 結果をDL（CSV）"
+    },
+    {
+      "cn": "建模方法",
+      "en": "Modeling method",
+      "ja": "モデリング手法"
+    },
+    {
+      "cn": "生存时间列（time）",
+      "en": "Survival time column (time)",
+      "ja": "生存時間列（time）"
+    },
+    {
+      "cn": "结局状态列（0=截尾, 1=事件）",
+      "en": "Status column (0=censored, 1=event)",
+      "ja": "状態列（0=打切, 1=事象）"
+    },
+    {
+      "cn": "匹配分层变量（strata）",
+      "en": "Matching stratum (strata)",
+      "ja": "マッチング層別変数（strata）"
+    },
+    {
+      "cn": "因变量 Y",
+      "en": "Dependent Y",
+      "ja": "従属変数 Y"
+    },
+    {
+      "cn": "焦点自变量 X（批量）",
+      "en": "Focal predictors X (batch)",
+      "ja": "主予測子 X（一括）"
+    },
+    {
+      "cn": "控制变量（可选）",
+      "en": "Control variables (optional)",
+      "ja": "制御変数（任意）"
+    },
+    {
+      "cn": "组变量（可选）",
+      "en": "Grouping variable (optional)",
+      "ja": "群分け変数（任意）"
+    },
+    {
+      "cn": "拟合线横轴变量（visreg）",
+      "en": "X-axis variable for fit line (visreg)",
+      "ja": "フィット線の横軸変数（visreg）"
+    },
+    {
+      "cn": "连续因变量线性回归",
+      "en": "Linear regression for continuous outcome",
+      "ja": "連続アウトカムの線形回帰"
+    },
+    {
+      "cn": "0/1 因变量逻辑回归",
+      "en": "Logistic regression for 0/1 outcome",
+      "ja": "0/1 アウトカムのロジスティック回帰"
+    },
+    {
+      "cn": "计数数据泊松回归",
+      "en": "Poisson regression for count data",
+      "ja": "計数データのポアソン回帰"
+    },
+    {
+      "cn": "生存数据 Cox 比例风险模型",
+      "en": "Cox proportional hazards for survival data",
+      "ja": "生存データの Cox 比例ハザード"
+    },
+    {
+      "cn": "生存数据参数回归",
+      "en": "Parametric survival regression",
+      "ja": "パラメトリック生存回帰"
+    },
+    {
+      "cn": "匹配病例对照条件逻辑回归",
+      "en": "Conditional logistic for matched case-control",
+      "ja": "マッチドケースコントロールの条件付きロジスティック"
+    },
+    {
+      "cn": "病例-队列设计生存模型",
+      "en": "Case-cohort survival model",
+      "ja": "ケースコホートデザインの生存モデル"
+    },
+    {
+      "cn": "选择颜色",
+      "en": "Pick colors",
+      "ja": "色を選択"
+    },
+    {
+      "cn": "已选颜色",
+      "en": "Selected colors",
+      "ja": "選択中の色"
+    },
+    {
+      "cn": "添加新颜色",
+      "en": "Add a new color",
+      "ja": "新しい色を追加"
+    },
+    {
+      "cn": "添加",
+      "en": "Add",
+      "ja": "追加"
+    },
+    {
+      "cn": "关闭",
+      "en": "Close",
+      "ja": "閉じる"
+    },
+    {
+      "cn": "可通过点击色块或单击\"Backspace\"键删除色块",
+      "en": "Click a swatch or press Backspace to remove it",
+      "ja": "色をクリックするか Backspace キーで削除できます"
+    },
+    {
+      "cn": "使用说明",
+      "en": "User Guide",
+      "ja": "使い方"
+    },
+    {
+      "cn": "选择变量",
+      "en": "Select variables",
+      "ja": "変数を選択"
+    },
+    {
+      "cn": "加权 Kappa",
+      "en": "Weighted Kappa",
+      "ja": "重み付き Kappa"
+    },
+    {
+      "cn": "第2步：你的因变量（结局变量）是什么类型？",
+      "en": "Step 2: What type is your dependent (outcome) variable?",
+      "ja": "ステップ2：従属変数（アウトカム）の種類は？"
+    },
+    {
+      "cn": "连续型数值（如血压值、体重、实验室指标）",
+      "en": "Continuous numeric (e.g. blood pressure, weight, lab values)",
+      "ja": "連続型数値（例：血圧、体重、検査値）"
+    },
+    {
+      "cn": "分类型变量（如治愈/未治愈、疾病分期I/II/III/IV）",
+      "en": "Categorical (e.g. cured/not cured, disease stage I/II/III/IV)",
+      "ja": "分類型変数（例：治癒／未治癒、疾病ステージ I/II/III/IV）"
+    },
+    {
+      "cn": "第2步：你想分析哪种关联？",
+      "en": "Step 2: What kind of association do you want to analyze?",
+      "ja": "ステップ2：どのような関連を解析しますか？"
+    },
+    {
+      "cn": "两个或多个连续变量之间的相关性",
+      "en": "Correlation between two or more continuous variables",
+      "ja": "2つ以上の連続変数間の相関"
+    },
+    {
+      "cn": "控制混杂变量后的偏相关分析",
+      "en": "Partial correlation, controlling for confounders",
+      "ja": "交絡変数を制御した後の偏相関分析"
+    },
+    {
+      "cn": "第2步：你的一致性检验场景是？",
+      "en": "Step 2: What is your agreement-testing scenario?",
+      "ja": "ステップ2：一致性検定のシナリオは？"
+    },
+    {
+      "cn": "量表/问卷的内部一致性（信度）",
+      "en": "Internal consistency (reliability) of a scale or questionnaire",
+      "ja": "尺度／問診票の内的一貫性（信頼性）"
+    },
+    {
+      "cn": "2位评定者对分类变量的一致性",
+      "en": "Agreement between two raters on a categorical variable",
+      "ja": "2名の評価者の分類変数に対する一致性"
+    },
+    {
+      "cn": "多位评定者对分类变量的一致性",
+      "en": "Agreement among multiple raters on a categorical variable",
+      "ja": "複数評価者の分類変数に対する一致性"
+    },
+    {
+      "cn": "多位评定者对连续变量的一致性（ICC）",
+      "en": "Agreement among multiple raters on a continuous variable (ICC)",
+      "ja": "複数評価者の連続変数に対する一致性（ICC）"
+    },
+    {
+      "cn": "两种测量方法的一致性比较（Bland-Altman）",
+      "en": "Agreement between two measurement methods (Bland-Altman)",
+      "ja": "2 つの測定手法の一致性比較（Bland-Altman）"
+    },
+    {
+      "cn": "第2步：你的因变量是什么类型？",
+      "en": "Step 2: What type is your dependent variable?",
+      "ja": "ステップ2：従属変数の種類は？"
+    },
+    {
+      "cn": "连续型（如血压、体重）→ 线性回归",
+      "en": "Continuous (e.g. blood pressure, weight) → Linear regression",
+      "ja": "連続型（例：血圧、体重）→ 線形回帰"
+    },
+    {
+      "cn": "二分类（如是/否、阳性/阴性）→ Logistic 回归",
+      "en": "Binary (e.g. yes/no, positive/negative) → Logistic regression",
+      "ja": "二値（例：有／無、陽性／陰性）→ ロジスティック回帰"
+    },
+    {
+      "cn": "计数型（如发作次数、住院次数）→ Poisson 回归",
+      "en": "Count (e.g. number of episodes or admissions) → Poisson regression",
+      "ja": "計数型（例：発作回数、入院回数）→ Poisson 回帰"
+    },
+    {
+      "cn": "生存时间 + 事件状态 → Cox 回归",
+      "en": "Survival time + event status → Cox regression",
+      "ja": "生存時間＋事象状態 → Cox 回帰"
+    },
+    {
+      "cn": "第2步：你的生存分析需求是？",
+      "en": "Step 2: What is your survival-analysis goal?",
+      "ja": "ステップ2：生存解析の目的は？"
+    },
+    {
+      "cn": "绘制生存曲线、比较不同组的生存差异",
+      "en": "Plot survival curves and compare survival between groups",
+      "ja": "生存曲線を描画し、群間で生存差を比較"
+    },
+    {
+      "cn": "分析多个危险因素对生存的影响（Cox 回归）",
+      "en": "Assess the effect of multiple risk factors on survival (Cox regression)",
+      "ja": "複数のリスク因子が生存に与える影響を解析（Cox 回帰）"
+    },
+    {
+      "cn": "使用参数模型拟合生存数据（Survreg）",
+      "en": "Fit survival data with a parametric model (Survreg)",
+      "ja": "パラメトリックモデルで生存データをフィット（Survreg）"
+    },
+    {
+      "cn": "第2步：你想做哪种描述性分析？",
+      "en": "Step 2: Which descriptive analysis do you want?",
+      "ja": "ステップ2：どの記述的解析を行いますか？"
+    },
+    {
+      "cn": "查看数据的基本分布（均值、中位数、频率等）",
+      "en": "View basic distribution (mean, median, frequencies, etc.)",
+      "ja": "データの基本分布を確認(平均、中央値、度数など)"
+    },
+    {
+      "cn": "生成分组的描述性统计表",
+      "en": "Generate grouped descriptive-statistics tables",
+      "ja": "群別の記述統計表を生成"
+    },
+    {
+      "cn": "绘制数据分布图（直方图、箱线图等）",
+      "en": "Plot data distributions (histograms, boxplots, etc.)",
+      "ja": "データ分布を描画(ヒストグラム、箱ひげ図など)"
+    },
+    {
+      "cn": "第3步：你的样本设计是？",
+      "en": "Step 3: What is your sample design?",
+      "ja": "ステップ3：標本デザインは？"
+    },
+    {
+      "cn": "两组独立样本（如治疗组 vs 对照组）",
+      "en": "Two independent groups (e.g. treatment vs control)",
+      "ja": "2群独立標本（例：治療群 vs 対照群）"
+    },
+    {
+      "cn": "两组配对样本（如同一患者治疗前后）",
+      "en": "Two paired groups (e.g. same patient before/after)",
+      "ja": "2群対応標本（例：同一患者の治療前後）"
+    },
+    {
+      "cn": "三组及以上独立样本",
+      "en": "Three or more independent groups",
+      "ja": "3群以上の独立標本"
+    },
+    {
+      "cn": "第3步：你的分类数据设计是？",
+      "en": "Step 3: What is your categorical-data design?",
+      "ja": "ステップ3：分類データのデザインは？"
+    },
+    {
+      "cn": "两组独立样本，2×2列联表",
+      "en": "Two independent groups, 2×2 contingency table",
+      "ja": "2群独立標本、2×2 分割表"
+    },
+    {
+      "cn": "两组独立样本，R×C列联表",
+      "en": "Two independent groups, R×C contingency table",
+      "ja": "2群独立標本、R×C 分割表"
+    },
+    {
+      "cn": "配对设计（同一对象前后比较）",
+      "en": "Paired design (before/after on same subject)",
+      "ja": "対応のあるデザイン（同一対象の前後比較）"
+    },
+    {
+      "cn": "需要分层分析（控制混杂因素）",
+      "en": "Stratified analysis required (control for confounders)",
+      "ja": "層別解析が必要（交絡因子の制御）"
+    },
+    {
+      "cn": "有序分类变量的趋势检验",
+      "en": "Trend test for ordered categorical variables",
+      "ja": "順序カテゴリ変数の傾向検定"
+    },
+    {
+      "cn": "确认你的选择",
+      "en": "Confirm your selection",
+      "ja": "選択を確認"
+    },
+    {
+      "cn": "点击「获取推荐」，AI 助手将根据你的选择推荐最合适的分析模块。",
+      "en": "Click Get Recommendation and the AI assistant will recommend the most suitable analysis module.",
+      "ja": "「推奨を取得」をクリックすると、AIアシスタントが選択に基づいて最適な解析モジュールを推奨します。"
+    },
+    {
+      "cn": "研究目的: ",
+      "en": "Research goal: ",
+      "ja": "研究目的: "
+    },
+    {
+      "cn": "具体类型: ",
+      "en": "Specific type: ",
+      "ja": "具体的な種類: "
+    },
+    {
+      "cn": "样本设计: ",
+      "en": "Sample design: ",
+      "ja": "標本デザイン: "
+    },
+    {
+      "cn": "比较不同组之间的差异",
+      "en": "Compare differences between groups",
+      "ja": "群間の差を比較"
+    },
+    {
+      "cn": "评估一致性/信度",
+      "en": "Evaluate agreement/reliability",
+      "ja": "一致性／信頼性を評価"
+    },
+    {
+      "cn": "建立预测模型或分析危险因素",
+      "en": "Build predictive models or analyze risk factors",
+      "ja": "予測モデル構築またはリスク因子の解析"
+    },
+    {
+      "cn": "分析生存时间或事件发生",
+      "en": "Analyze survival time or event occurrence",
+      "ja": "生存期間または事象発生の解析"
+    },
+    {
+      "cn": "数据描述和探索",
+      "en": "Data description and exploration",
+      "ja": "データの記述と探索"
+    },
+    {
+      "cn": "推荐结果",
+      "en": "Recommendation",
+      "ja": "推奨結果"
+    },
+    {
+      "cn": "推荐模块：",
+      "en": "Recommended module: ",
+      "ja": "推奨モジュール："
+    },
+    {
+      "cn": "推荐方法：",
+      "en": "Recommended method: ",
+      "ja": "推奨手法："
+    },
+    {
+      "cn": "说明：",
+      "en": "Description: ",
+      "ja": "説明："
+    },
+    {
+      "cn": "前往",
+      "en": "Go to",
+      "ja": "移動"
+    },
+    {
+      "cn": "描述性统计分析",
+      "en": "Descriptive statistical analysis",
+      "ja": "記述統計解析"
+    },
+    {
+      "cn": "独立样本 t 检验 / Mann-Whitney U 检验",
+      "en": "Independent t-test / Mann-Whitney U",
+      "ja": "独立 t 検定／Mann-Whitney U"
+    },
+    {
+      "cn": "配对样本 t 检验 / Wilcoxon 符号秩检验",
+      "en": "Paired t-test / Wilcoxon signed-rank",
+      "ja": "対応 t 検定／Wilcoxon 符号順位"
+    },
+    {
+      "cn": "单因素方差分析（ANOVA）/ Kruskal-Wallis 检验",
+      "en": "One-way ANOVA / Kruskal-Wallis",
+      "ja": "一元配置 ANOVA／Kruskal-Wallis"
+    },
+    {
+      "cn": "Pearson χ² 检验 / Fisher 精确检验",
+      "en": "Pearson χ² / Fisher's exact test",
+      "ja": "Pearson χ²／Fisher 正確検定"
+    },
+    {
+      "cn": "Pearson χ² 检验",
+      "en": "Pearson χ² test",
+      "ja": "Pearson χ² 検定"
+    },
+    {
+      "cn": "McNemar 检验",
+      "en": "McNemar test",
+      "ja": "McNemar 検定"
+    },
+    {
+      "cn": "CMH 分层检验",
+      "en": "CMH stratified test",
+      "ja": "CMH 層別検定"
+    },
+    {
+      "cn": "趋势 χ² 检验",
+      "en": "Trend χ² test",
+      "ja": "傾向 χ² 検定"
+    },
+    {
+      "cn": "卡方检验",
+      "en": "Chi-squared test",
+      "ja": "カイ二乗検定"
+    },
+    {
+      "cn": "Pearson / Spearman / Kendall 相关分析",
+      "en": "Pearson / Spearman / Kendall correlation",
+      "ja": "Pearson／Spearman／Kendall 相関"
+    },
+    {
+      "cn": "偏相关分析",
+      "en": "Partial correlation",
+      "ja": "偏相関分析"
+    },
+    {
+      "cn": "组内相关系数（ICC）",
+      "en": "Intraclass correlation (ICC)",
+      "ja": "級内相関係数（ICC）"
+    },
+    {
+      "cn": "Bland-Altman 分析",
+      "en": "Bland-Altman analysis",
+      "ja": "Bland-Altman 分析"
+    },
+    {
+      "cn": "Logistic 回归",
+      "en": "Logistic regression",
+      "ja": "ロジスティック回帰"
+    },
+    {
+      "cn": "Poisson 回归",
+      "en": "Poisson regression",
+      "ja": "Poisson 回帰"
+    },
+    {
+      "cn": "Cox 比例风险回归",
+      "en": "Cox proportional hazards regression",
+      "ja": "Cox 比例ハザード回帰"
+    },
+    {
+      "cn": "回归分析",
+      "en": "Regression analysis",
+      "ja": "回帰分析"
+    },
+    {
+      "cn": "Kaplan-Meier 生存曲线 + Log-rank 检验",
+      "en": "Kaplan-Meier survival curve + Log-rank test",
+      "ja": "Kaplan-Meier 生存曲線＋Log-rank 検定"
+    },
+    {
+      "cn": "参数生存模型（Survreg）",
+      "en": "Parametric survival model (Survreg)",
+      "ja": "パラメトリック生存モデル（Survreg）"
+    },
+    {
+      "cn": "生存分析",
+      "en": "Survival analysis",
+      "ja": "生存解析"
+    },
+    {
+      "cn": "前往「描述性统计」模块，可查看数据的基本分布特征（均值、中位数、标准差、频率等），支持分组统计和多种可视化图表。",
+      "en": "Go to the Descriptive Statistics module to view basic distribution features (mean, median, SD, frequencies, etc.) with grouped statistics and multiple visualizations.",
+      "ja": "「記述統計」モジュールへ移動。基本的な分布特性（平均、中央値、標準偏差、度数など）を確認可能、群別統計と多様な可視化に対応。"
+    },
+    {
+      "cn": "前往「定量资料分析」模块，平台会自动检测正态性和方差齐性，并推荐合适的参数/非参数检验方法。",
+      "en": "Go to the Quantitative Analysis module. The platform automatically tests normality and variance homogeneity and recommends an appropriate parametric/non-parametric method.",
+      "ja": "「量的データ分析」モジュールへ移動。本プラットフォームは正規性と等分散を自動検出し、適切なパラメトリック／ノンパラメトリック手法を推奨します。"
+    },
+    {
+      "cn": "前往「定量资料分析」模块，选择三组及以上的比较方法。显著时将自动进行事后两两比较。",
+      "en": "Go to the Quantitative Analysis module and pick a multi-group comparison method. Post-hoc pairwise comparisons run automatically when the result is significant.",
+      "ja": "「量的データ分析」モジュールへ移動し、3群以上の比較手法を選択。有意な場合は事後対比較を自動実行します。"
+    },
+    {
+      "cn": "前往「定性资料分析」模块，根据你的数据特征选择合适的列联表检验方法。",
+      "en": "Go to the Categorical Analysis module and pick an appropriate contingency-table test for your data.",
+      "ja": "「質的データ分析」モジュールへ移動し、データに適した分割表検定を選択してください。"
+    },
+    {
+      "cn": "前往「相关性分析」模块，可计算相关系数矩阵、绘制热力图和散点图，支持偏相关分析。",
+      "en": "Go to the Correlation Analysis module to compute correlation matrices, draw heatmaps and scatter plots; partial correlation is supported.",
+      "ja": "「相関分析」モジュールへ移動。相関係数行列の算出、ヒートマップと散布図の描画、偏相関にも対応。"
+    },
+    {
+      "cn": "前往「一致性检验」模块，选择对应的一致性/信度分析方法。",
+      "en": "Go to the Consistency Tests module and pick the matching agreement / reliability method.",
+      "ja": "「一致性検定」モジュールへ移動し、対応する一致性／信頼性手法を選択してください。"
+    },
+    {
+      "cn": "前往「生存数据与回归分析」模块，选择对应的回归模型。支持森林图、列线图等可视化输出。",
+      "en": "Go to the Survival & Regression module and pick the matching regression model. Forest plots, nomograms and other visualizations are supported.",
+      "ja": "「生存・回帰分析」モジュールへ移動し、対応する回帰モデルを選択。フォレストプロットやノモグラムなどの可視化に対応。"
+    },
+    {
+      "cn": "前往「生存数据与回归分析」模块，可进行生存曲线绘制、多因素回归分析等。",
+      "en": "Go to the Survival & Regression module to draw survival curves and run multivariable regression analyses.",
+      "ja": "「生存・回帰分析」モジュールへ移動。生存曲線の描画や多変量回帰解析が可能です。"
+    },
+    {
+      "cn": "AI 助手准备就绪",
+      "en": "AI assistant is ready",
+      "ja": "AI アシスタントは準備完了"
+    },
+    {
+      "cn": "描述你的研究问题，或先完成上方问卷后点击「根据问卷选择自动分析」",
+      "en": "Describe your research question, or complete the questionnaire above and click Auto-analyze.",
+      "ja": "研究課題を記述するか、上の問診を完了して「問診に基づき自動解析」をクリックしてください。"
+    },
+    {
+      "cn": "描述你的研究问题，例如：我想比较两组患者的血压差异...",
+      "en": "Describe your research question, e.g. I want to compare blood pressure between two patient groups...",
+      "ja": "研究課題を記述してください、例：2群の患者の血圧差を比較したい..."
+    },
+    {
+      "cn": "请先完成上方的问卷选择，然后再点击自动分析按钮。或者你也可以直接在输入框中描述你的研究问题。",
+      "en": "Please complete the questionnaire above before clicking Auto-analyze, or describe your research question directly in the input box.",
+      "ja": "自動解析ボタンをクリックする前に、上の問診を完了してください。あるいは入力欄に直接研究課題を記述することも可能です。"
+    },
+    {
+      "cn": "请根据我在问卷中的以下选择，详细分析我应该使用哪种统计分析方法，",
+      "en": "Based on my questionnaire selections below, please analyze in detail which statistical method I should use, ",
+      "ja": "以下の問診選択に基づいて、私が使うべき統計手法を詳しく解析してください、"
+    },
+    {
+      "cn": "并说明该方法的适用场景、前提条件、以及在 ESP 平台中应该前往哪个模块操作：",
+      "en": "and explain the applicable scenarios, assumptions, and which ESP module to use:",
+      "ja": "適用シナリオ、前提条件、および ESP プラットフォーム内で操作すべきモジュールを説明してください："
+    },
+    {
+      "cn": "自动分析",
+      "en": "Auto-analyze",
+      "ja": "自動解析"
+    },
+    {
+      "cn": "API请求失败，状态码: ",
+      "en": "API request failed, status code: ",
+      "ja": "API リクエスト失敗、ステータスコード: "
+    },
+    {
+      "cn": "请检查网络连接或API密钥是否有效。",
+      "en": "Please check your network connection or API key.",
+      "ja": "ネットワーク接続または API キーをご確認ください。"
+    },
+    {
+      "cn": "调用AI接口时出错: ",
+      "en": "Error calling the AI API: ",
+      "ja": "AI API 呼び出し時にエラーが発生: "
+    },
+    {
+      "cn": "请检查网络连接后重试。",
+      "en": "Please check your network connection and try again.",
+      "ja": "ネットワーク接続を確認してから再試行してください。"
+    }
+  ]
+}
